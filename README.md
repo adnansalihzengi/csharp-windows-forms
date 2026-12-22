@@ -1,8 +1,8 @@
 # C# Windows Forms çalışmaları
 
-Meslek lisesindeki programlama dersinde yazdığımız Windows Forms uygulamaları. Projelere hocamızın verdiği dosyalar üzerinde derste çalıştık, eksik kalan özellikler sonradan tamamlandı. Öğrenci adları uydurmadır, kart görselleri sonradan yeniden çizildi.
+Meslek lisesi programlama dersinde yazdığım C# Windows Forms uygulamaları.
 
-*C# Windows Forms exercises from my vocational high school programming class, built on files provided by our teacher, with the missing features completed afterwards.*
+*C# Windows Forms applications I wrote in my vocational high school programming class.*
 
 ## Projeler
 
