@@ -228,7 +228,7 @@
             // label16
             // 
             this.label16.AutoSize = true;
-            this.label16.Location = new System.Drawing.Point(163, 439);
+            this.label16.Location = new System.Drawing.Point(190, 439);
             this.label16.Name = "label16";
             this.label16.Size = new System.Drawing.Size(0, 16);
             this.label16.TabIndex = 2;
@@ -239,8 +239,9 @@
             this.button10.Name = "button10";
             this.button10.Size = new System.Drawing.Size(63, 43);
             this.button10.TabIndex = 3;
-            this.button10.Text = ">>>>";
+            this.button10.Text = "<<<<";
             this.button10.UseVisualStyleBackColor = true;
+            this.button10.Click += new System.EventHandler(this.button10_Click);
             // 
             // groupBox3
             // 
@@ -384,6 +385,7 @@
             this.button5.TabIndex = 2;
             this.button5.Text = "İLK KAYIT";
             this.button5.UseVisualStyleBackColor = true;
+            this.button5.Click += new System.EventHandler(this.button5_Click);
             // 
             // label7
             // 
@@ -406,6 +408,7 @@
             this.button6.TabIndex = 2;
             this.button6.Text = "ÖNCEKİ KAYIT";
             this.button6.UseVisualStyleBackColor = true;
+            this.button6.Click += new System.EventHandler(this.button6_Click);
             // 
             // labelsinif
             // 
@@ -426,6 +429,7 @@
             this.button7.TabIndex = 2;
             this.button7.Text = "SONRAKİ KAYIT";
             this.button7.UseVisualStyleBackColor = true;
+            this.button7.Click += new System.EventHandler(this.button7_Click);
             // 
             // button8
             // 
@@ -437,6 +441,7 @@
             this.button8.TabIndex = 2;
             this.button8.Text = "SON KAYIT";
             this.button8.UseVisualStyleBackColor = true;
+            this.button8.Click += new System.EventHandler(this.button8_Click);
             // 
             // groupBox2
             // 

@@ -17,6 +17,12 @@ namespace rastgeleOgrenciAtama
             InitializeComponent();
         }
         Random rastgeleNesnesi=new Random();
+
+        private void SayilariGuncelle()
+        {
+            label6.Text = listBoxGrup1.Items.Count.ToString();
+            label8.Text = listBoxGrup2.Items.Count.ToString();
+        }
         
         private void button1_Click(object sender, EventArgs e)
         {
@@ -38,6 +44,7 @@ namespace rastgeleOgrenciAtama
                 }
 
                 listBoxSinifListesi.Items.RemoveAt(secilenOgrenciIndeksi);
+                SayilariGuncelle();
                 //listBoxSinifListesi.Items.Remove(secilenOgrenci);
             }
             else
@@ -57,6 +64,7 @@ namespace rastgeleOgrenciAtama
 
                 listBoxGrup2.Items.Add(secilenOgrenci);
                 listBoxGrup1.Items.RemoveAt(rastgelesec);
+                SayilariGuncelle();
             }
             else
             {
@@ -77,6 +85,7 @@ namespace rastgeleOgrenciAtama
                 string secilenOgrenci = listBoxGrup2.Items[rastgelesec].ToString();
                 listBoxGrup1.Items.Add(secilenOgrenci);
                 listBoxGrup2.Items.RemoveAt(rastgelesec);
+                SayilariGuncelle();
             }
             else
             {
@@ -97,6 +106,7 @@ namespace rastgeleOgrenciAtama
                 string secilenOge = listBoxGrup1.SelectedItem.ToString();
                 listBoxGrup2.Items.Add(secilenOge);
                 listBoxGrup1.Items.Remove(secilenOge);
+                SayilariGuncelle();
 
             }
 
@@ -117,6 +127,7 @@ namespace rastgeleOgrenciAtama
                 string secob = listBoxGrup2.SelectedItem.ToString();
                 listBoxGrup1.Items.Add(secob);
                 listBoxGrup2.Items.Remove(secob);
+                SayilariGuncelle();
             }
         }   
             

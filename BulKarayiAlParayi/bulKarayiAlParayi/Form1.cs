@@ -81,9 +81,18 @@ namespace bulKarayiAlParayi
 
         int toplamPuan = 0;
 
+        // Kart açıldıktan sonra tekrar tıklanıp puan alınmasın diye kartları kilitler.
+        private void KartlariAc(bool acik)
+        {
+            pictureBox1.Enabled = acik;
+            pictureBox2.Enabled = acik;
+            pictureBox3.Enabled = acik;
+        }
+
         private void pictureBox1_Click(object sender, EventArgs e)
         {
-            
+            KartlariAc(false);
+
             pictureBox1.ImageLocation = $"resimler/{listBox2.Items[0]}";
             pictureBox2.ImageLocation = $"resimler/{listBox2.Items[1]}";
             pictureBox3.ImageLocation = $"resimler/{listBox2.Items[2]}";
@@ -101,7 +110,8 @@ namespace bulKarayiAlParayi
 
         private void pictureBox2_Click(object sender, EventArgs e)
         {
-            
+            KartlariAc(false);
+
             pictureBox1.ImageLocation = $"resimler/{listBox2.Items[0]}";
             pictureBox2.ImageLocation = $"resimler/{listBox2.Items[1]}";
             pictureBox3.ImageLocation = $"resimler/{listBox2.Items[2]}";
@@ -117,7 +127,8 @@ namespace bulKarayiAlParayi
 
         private void pictureBox3_Click(object sender, EventArgs e)
         {
-           
+            KartlariAc(false);
+
             pictureBox1.ImageLocation = $"resimler/{listBox2.Items[0]}";
             pictureBox2.ImageLocation = $"resimler/{listBox2.Items[1]}";
             pictureBox3.ImageLocation = $"resimler/{listBox2.Items[2]}";
@@ -134,6 +145,7 @@ namespace bulKarayiAlParayi
 
         private void buttonYenile_Click(object sender, EventArgs e)
         {
+            KartlariAc(true);
             listBox2.Items.Clear();
 
             listBox1.Items.Add("A.png");
