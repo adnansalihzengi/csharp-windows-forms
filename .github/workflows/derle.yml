@@ -1,0 +1,60 @@
+name: Derle
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  derle:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: microsoft/setup-msbuild@v2
+
+      - name: Uygulamaları derle ve paketle
+        shell: pwsh
+        run: |
+          $uygulamalar = [ordered]@{
+            "Bul Karayi Al Parayi" = "BulKarayiAlParayi/bulKarayiAlParayi/bulKarayiAlParayi.csproj"
+            "Marmaray Bilet Ucreti" = "MarmarayUcreti/TrenUcreti/TrenUcreti.csproj"
+            "Ogrenci Kayit" = "OgrenciKayit/OgrenciKayit/OgrenciKayit.csproj"
+            "Grup Dagitici" = "GrupDagitici/rastgeleOgrenciAtama/rastgeleOgrenciAtama.csproj"
+          }
+          foreach ($ad in $uygulamalar.Keys) {
+            $proje = $uygulamalar[$ad]
+            msbuild $proje -p:Configuration=Release -p:DebugType=none -nologo -v:m
+            if ($LASTEXITCODE -ne 0) { exit 1 }
+            New-Item -ItemType Directory -Force "paket/$ad" | Out-Null
+            Copy-Item "$(Split-Path $proje)/bin/Release/*" "paket/$ad" -Recurse
+          }
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: csharp-uygulamalari
+          path: paket
+
+  yayinla:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: derle
+    runs-on: windows-2022
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: csharp-uygulamalari
+          path: paket
+
+      - name: Sürümü yayınla
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          Compress-Archive -Path paket/* -DestinationPath csharp-uygulamalari.zip
+          gh release create "${{ github.ref_name }}" csharp-uygulamalari.zip --repo "${{ github.repository }}" --title "C# uygulamaları ${{ github.ref_name }}" --notes "Dört uygulama tek zip içinde. Zip'i klasöre çıkar, uygulamanın klasöründeki .exe dosyasını aç. Windows ve .NET Framework 4.7.2 veya üstü gerekir."

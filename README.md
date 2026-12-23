@@ -33,5 +33,10 @@ Konular: `ListBox`, `Random`
 ### Alıştırmalar
 `Alistirmalar` klasöründe ListBox ve ComboBox üzerine üç küçük örnek var.
 
-## Çalıştırma
+## İndir ve dene
+[Uygulamaları indir (zip)](https://github.com/adnansalihzengi/csharp-windows-forms/releases/latest/download/csharp-uygulamalari.zip)
+
+Zip'i bir klasöre çıkar, istediğin uygulamanın klasöründeki `.exe` dosyasını aç. Uygulamalar imzalı olmadığı için Windows ilk açılışta uyarı gösterebilir.
+
+## Koddan çalıştırma
 Visual Studio ile ilgili klasördeki `.sln` dosyasını aç ve F5'e bas. .NET Framework 4.7.2 gerekir.
