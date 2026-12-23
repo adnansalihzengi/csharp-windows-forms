@@ -20,20 +20,18 @@ namespace rastgeleOgrenciAtama
 
         private void SayilariGuncelle()
         {
-            label6.Text = listBoxGrup1.Items.Count.ToString();
-            label8.Text = listBoxGrup2.Items.Count.ToString();
+            labelGrup1Sayisi.Text = listBoxGrup1.Items.Count.ToString();
+            labelGrup2Sayisi.Text = listBoxGrup2.Items.Count.ToString();
         }
         
-        private void button1_Click(object sender, EventArgs e)
+        private void buttonRastgeleAta_Click(object sender, EventArgs e)
         {
             if(listBoxSinifListesi.Items.Count>0)
             {
                 int secilenOgrenciIndeksi = rastgeleNesnesi.Next(0, listBoxSinifListesi.Items.Count);
-                //MessageBox.Show("Seçilen İndeks ="+secilenOgrenciIndeksi);
                 string secilenOgrenci = listBoxSinifListesi.Items[secilenOgrenciIndeksi].ToString();
 
                 int rastgeleGrupSec = rastgeleNesnesi.Next(1, 3); // 1 ya da 2 üretecek
-                                                                  //MessageBox.Show("Seçilen Grup ="+rastgeleGrupSec);
                 if (rastgeleGrupSec == 1)
                 {
                     listBoxGrup1.Items.Add(secilenOgrenci);
@@ -45,7 +43,6 @@ namespace rastgeleOgrenciAtama
 
                 listBoxSinifListesi.Items.RemoveAt(secilenOgrenciIndeksi);
                 SayilariGuncelle();
-                //listBoxSinifListesi.Items.Remove(secilenOgrenci);
             }
             else
             {
@@ -55,7 +52,7 @@ namespace rastgeleOgrenciAtama
 
         }
 
-        private void button2_Click(object sender, EventArgs e)
+        private void buttonRastgeleGrup2_Click(object sender, EventArgs e)
         {
             if (listBoxGrup1.Items.Count > 0)
             {
@@ -77,7 +74,7 @@ namespace rastgeleOgrenciAtama
 
         }
 
-        private void button3_Click(object sender, EventArgs e)
+        private void buttonRastgeleGrup1_Click(object sender, EventArgs e)
         {
             if (listBoxGrup2.Items.Count>0)
             {
@@ -94,7 +91,7 @@ namespace rastgeleOgrenciAtama
             }
         }
 
-        private void button4_Click(object sender, EventArgs e)
+        private void buttonGrup2yeTasi_Click(object sender, EventArgs e)
         {
 
             if(listBoxGrup1.SelectedItem == null)
@@ -116,7 +113,7 @@ namespace rastgeleOgrenciAtama
             
         }
 
-        private void button5_Click(object sender, EventArgs e)
+        private void buttonGrup1eTasi_Click(object sender, EventArgs e)
         {
             if(listBoxGrup2.SelectedItem == null)
             {

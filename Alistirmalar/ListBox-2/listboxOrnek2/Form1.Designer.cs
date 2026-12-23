@@ -29,11 +29,11 @@
         private void InitializeComponent()
         {
             this.buttonEkle = new System.Windows.Forms.Button();
-            this.label1 = new System.Windows.Forms.Label();
+            this.labelIsimGiris = new System.Windows.Forms.Label();
             this.textBoxIsim = new System.Windows.Forms.TextBox();
-            this.listBoxIsımler = new System.Windows.Forms.ListBox();
-            this.label2 = new System.Windows.Forms.Label();
-            this.button1 = new System.Windows.Forms.Button();
+            this.listBoxIsimler = new System.Windows.Forms.ListBox();
+            this.labelIsimler = new System.Windows.Forms.Label();
+            this.buttonGoster = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // buttonEkle
@@ -47,15 +47,15 @@
             this.buttonEkle.UseVisualStyleBackColor = true;
             this.buttonEkle.Click += new System.EventHandler(this.buttonEkle_Click);
             // 
-            // label1
+            // labelIsimGiris
             // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(26, 25);
-            this.label1.Margin = new System.Windows.Forms.Padding(6, 0, 6, 0);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(169, 32);
-            this.label1.TabIndex = 1;
-            this.label1.Text = "İsim Giriniz :";
+            this.labelIsimGiris.AutoSize = true;
+            this.labelIsimGiris.Location = new System.Drawing.Point(26, 25);
+            this.labelIsimGiris.Margin = new System.Windows.Forms.Padding(6, 0, 6, 0);
+            this.labelIsimGiris.Name = "labelIsimGiris";
+            this.labelIsimGiris.Size = new System.Drawing.Size(169, 32);
+            this.labelIsimGiris.TabIndex = 1;
+            this.labelIsimGiris.Text = "İsim Giriniz :";
             // 
             // textBoxIsim
             // 
@@ -65,47 +65,47 @@
             this.textBoxIsim.Size = new System.Drawing.Size(196, 38);
             this.textBoxIsim.TabIndex = 2;
             // 
-            // listBoxIsımler
+            // listBoxIsimler
             // 
-            this.listBoxIsımler.FormattingEnabled = true;
-            this.listBoxIsımler.ItemHeight = 31;
-            this.listBoxIsımler.Location = new System.Drawing.Point(276, 64);
-            this.listBoxIsımler.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
-            this.listBoxIsımler.Name = "listBoxIsımler";
-            this.listBoxIsımler.Size = new System.Drawing.Size(184, 345);
-            this.listBoxIsımler.TabIndex = 3;
+            this.listBoxIsimler.FormattingEnabled = true;
+            this.listBoxIsimler.ItemHeight = 31;
+            this.listBoxIsimler.Location = new System.Drawing.Point(276, 64);
+            this.listBoxIsimler.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
+            this.listBoxIsimler.Name = "listBoxIsimler";
+            this.listBoxIsimler.Size = new System.Drawing.Size(184, 345);
+            this.listBoxIsimler.TabIndex = 3;
             // 
-            // label2
+            // labelIsimler
             // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(270, 17);
-            this.label2.Margin = new System.Windows.Forms.Padding(6, 0, 6, 0);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(97, 32);
-            this.label2.TabIndex = 1;
-            this.label2.Text = "İsimler";
+            this.labelIsimler.AutoSize = true;
+            this.labelIsimler.Location = new System.Drawing.Point(270, 17);
+            this.labelIsimler.Margin = new System.Windows.Forms.Padding(6, 0, 6, 0);
+            this.labelIsimler.Name = "labelIsimler";
+            this.labelIsimler.Size = new System.Drawing.Size(97, 32);
+            this.labelIsimler.TabIndex = 1;
+            this.labelIsimler.Text = "İsimler";
             // 
-            // button1
+            // buttonGoster
             // 
-            this.button1.Location = new System.Drawing.Point(56, 196);
-            this.button1.Margin = new System.Windows.Forms.Padding(6);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(150, 56);
-            this.button1.TabIndex = 0;
-            this.button1.Text = "GÖSTER";
-            this.button1.UseVisualStyleBackColor = true;
-            this.button1.Click += new System.EventHandler(this.button1_Click);
+            this.buttonGoster.Location = new System.Drawing.Point(56, 196);
+            this.buttonGoster.Margin = new System.Windows.Forms.Padding(6);
+            this.buttonGoster.Name = "buttonGoster";
+            this.buttonGoster.Size = new System.Drawing.Size(150, 56);
+            this.buttonGoster.TabIndex = 0;
+            this.buttonGoster.Text = "GÖSTER";
+            this.buttonGoster.UseVisualStyleBackColor = true;
+            this.buttonGoster.Click += new System.EventHandler(this.buttonGoster_Click);
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(16F, 31F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(510, 451);
-            this.Controls.Add(this.listBoxIsımler);
+            this.Controls.Add(this.listBoxIsimler);
             this.Controls.Add(this.textBoxIsim);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.label1);
-            this.Controls.Add(this.button1);
+            this.Controls.Add(this.labelIsimler);
+            this.Controls.Add(this.labelIsimGiris);
+            this.Controls.Add(this.buttonGoster);
             this.Controls.Add(this.buttonEkle);
             this.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
@@ -120,11 +120,11 @@
         #endregion
 
         private System.Windows.Forms.Button buttonEkle;
-        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label labelIsimGiris;
         private System.Windows.Forms.TextBox textBoxIsim;
-        private System.Windows.Forms.ListBox listBoxIsımler;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.ListBox listBoxIsimler;
+        private System.Windows.Forms.Label labelIsimler;
+        private System.Windows.Forms.Button buttonGoster;
     }
 }
 

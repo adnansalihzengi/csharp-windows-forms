@@ -28,464 +28,464 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
-            this.textBox3 = new System.Windows.Forms.TextBox();
-            this.label3 = new System.Windows.Forms.Label();
-            this.button3 = new System.Windows.Forms.Button();
-            this.button4 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
-            this.button9 = new System.Windows.Forms.Button();
-            this.button1 = new System.Windows.Forms.Button();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
-            this.label15 = new System.Windows.Forms.Label();
-            this.label16 = new System.Windows.Forms.Label();
-            this.button10 = new System.Windows.Forms.Button();
-            this.groupBox3 = new System.Windows.Forms.GroupBox();
-            this.listView1 = new System.Windows.Forms.ListView();
-            this.columnHeader1 = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
-            this.columnHeader2 = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
-            this.columnHeader3 = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
-            this.columnHeader4 = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
-            this.label6 = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
-            this.label13 = new System.Windows.Forms.Label();
-            this.labelsoyad = new System.Windows.Forms.Label();
-            this.labelno = new System.Windows.Forms.Label();
-            this.labelkayitno = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.labelad = new System.Windows.Forms.Label();
-            this.button5 = new System.Windows.Forms.Button();
-            this.label7 = new System.Windows.Forms.Label();
-            this.button6 = new System.Windows.Forms.Button();
-            this.labelsinif = new System.Windows.Forms.Label();
-            this.button7 = new System.Windows.Forms.Button();
-            this.button8 = new System.Windows.Forms.Button();
-            this.groupBox2 = new System.Windows.Forms.GroupBox();
-            this.groupBox1.SuspendLayout();
-            this.groupBox3.SuspendLayout();
-            this.groupBox2.SuspendLayout();
+            this.groupBoxOgrenci = new System.Windows.Forms.GroupBox();
+            this.comboBoxSinif = new System.Windows.Forms.ComboBox();
+            this.textBoxNo = new System.Windows.Forms.TextBox();
+            this.labelGirisNo = new System.Windows.Forms.Label();
+            this.buttonGuncelle = new System.Windows.Forms.Button();
+            this.buttonAra = new System.Windows.Forms.Button();
+            this.buttonSil = new System.Windows.Forms.Button();
+            this.buttonIptal = new System.Windows.Forms.Button();
+            this.buttonEkle = new System.Windows.Forms.Button();
+            this.textBoxSoyad = new System.Windows.Forms.TextBox();
+            this.textBoxAd = new System.Windows.Forms.TextBox();
+            this.labelGirisSinif = new System.Windows.Forms.Label();
+            this.labelGirisSoyad = new System.Windows.Forms.Label();
+            this.labelGirisAd = new System.Windows.Forms.Label();
+            this.labelSayiBaslik = new System.Windows.Forms.Label();
+            this.labelOgrenciSayisi = new System.Windows.Forms.Label();
+            this.buttonListeyiGizle = new System.Windows.Forms.Button();
+            this.groupBoxListe = new System.Windows.Forms.GroupBox();
+            this.listViewOgrenciler = new System.Windows.Forms.ListView();
+            this.columnHeaderNo = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+            this.columnHeaderAd = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+            this.columnHeaderSoyad = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+            this.columnHeaderSinif = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+            this.labelSoyadBaslik = new System.Windows.Forms.Label();
+            this.labelNoBaslik = new System.Windows.Forms.Label();
+            this.labelKayitNoBaslik = new System.Windows.Forms.Label();
+            this.labelSoyad = new System.Windows.Forms.Label();
+            this.labelNo = new System.Windows.Forms.Label();
+            this.labelKayitNo = new System.Windows.Forms.Label();
+            this.labelAdBaslik = new System.Windows.Forms.Label();
+            this.labelAd = new System.Windows.Forms.Label();
+            this.buttonIlkKayit = new System.Windows.Forms.Button();
+            this.labelSinifBaslik = new System.Windows.Forms.Label();
+            this.buttonOncekiKayit = new System.Windows.Forms.Button();
+            this.labelSinif = new System.Windows.Forms.Label();
+            this.buttonSonrakiKayit = new System.Windows.Forms.Button();
+            this.buttonSonKayit = new System.Windows.Forms.Button();
+            this.groupBoxBilgiler = new System.Windows.Forms.GroupBox();
+            this.groupBoxOgrenci.SuspendLayout();
+            this.groupBoxListe.SuspendLayout();
+            this.groupBoxBilgiler.SuspendLayout();
             this.SuspendLayout();
             // 
-            // groupBox1
+            // groupBoxOgrenci
             // 
-            this.groupBox1.Controls.Add(this.comboBox1);
-            this.groupBox1.Controls.Add(this.textBox3);
-            this.groupBox1.Controls.Add(this.label3);
-            this.groupBox1.Controls.Add(this.button3);
-            this.groupBox1.Controls.Add(this.button4);
-            this.groupBox1.Controls.Add(this.button2);
-            this.groupBox1.Controls.Add(this.button9);
-            this.groupBox1.Controls.Add(this.button1);
-            this.groupBox1.Controls.Add(this.textBox2);
-            this.groupBox1.Controls.Add(this.textBox1);
-            this.groupBox1.Controls.Add(this.label4);
-            this.groupBox1.Controls.Add(this.label2);
-            this.groupBox1.Controls.Add(this.label1);
-            this.groupBox1.Location = new System.Drawing.Point(13, 13);
-            this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(466, 141);
-            this.groupBox1.TabIndex = 0;
-            this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "Öğrenci Bilgileri";
+            this.groupBoxOgrenci.Controls.Add(this.comboBoxSinif);
+            this.groupBoxOgrenci.Controls.Add(this.textBoxNo);
+            this.groupBoxOgrenci.Controls.Add(this.labelGirisNo);
+            this.groupBoxOgrenci.Controls.Add(this.buttonGuncelle);
+            this.groupBoxOgrenci.Controls.Add(this.buttonAra);
+            this.groupBoxOgrenci.Controls.Add(this.buttonSil);
+            this.groupBoxOgrenci.Controls.Add(this.buttonIptal);
+            this.groupBoxOgrenci.Controls.Add(this.buttonEkle);
+            this.groupBoxOgrenci.Controls.Add(this.textBoxSoyad);
+            this.groupBoxOgrenci.Controls.Add(this.textBoxAd);
+            this.groupBoxOgrenci.Controls.Add(this.labelGirisSinif);
+            this.groupBoxOgrenci.Controls.Add(this.labelGirisSoyad);
+            this.groupBoxOgrenci.Controls.Add(this.labelGirisAd);
+            this.groupBoxOgrenci.Location = new System.Drawing.Point(13, 13);
+            this.groupBoxOgrenci.Name = "groupBoxOgrenci";
+            this.groupBoxOgrenci.Size = new System.Drawing.Size(466, 141);
+            this.groupBoxOgrenci.TabIndex = 0;
+            this.groupBoxOgrenci.TabStop = false;
+            this.groupBoxOgrenci.Text = "Öğrenci Bilgileri";
             // 
-            // comboBox1
+            // comboBoxSinif
             // 
-            this.comboBox1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Items.AddRange(new object[] {
+            this.comboBoxSinif.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.comboBoxSinif.FormattingEnabled = true;
+            this.comboBoxSinif.Items.AddRange(new object[] {
             "9",
             "10",
             "11",
             "12"});
-            this.comboBox1.Location = new System.Drawing.Point(79, 103);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(74, 24);
-            this.comboBox1.TabIndex = 3;
-            // 
-            // textBox3
-            // 
-            this.textBox3.Location = new System.Drawing.Point(79, 24);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(74, 22);
-            this.textBox3.TabIndex = 1;
-            // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(6, 26);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(31, 16);
-            this.label3.TabIndex = 0;
-            this.label3.Text = "No :";
-            // 
-            // button3
-            // 
-            this.button3.Enabled = false;
-            this.button3.Location = new System.Drawing.Point(264, 76);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(106, 54);
-            this.button3.TabIndex = 2;
-            this.button3.Text = "GÜNCELLE";
-            this.button3.UseVisualStyleBackColor = true;
-            this.button3.Click += new System.EventHandler(this.button3_Click);
-            // 
-            // button4
-            // 
-            this.button4.Location = new System.Drawing.Point(330, 11);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(60, 59);
-            this.button4.TabIndex = 2;
-            this.button4.Text = "ARA";
-            this.button4.UseVisualStyleBackColor = true;
-            this.button4.Click += new System.EventHandler(this.button4_Click);
-            // 
-            // button2
-            // 
-            this.button2.Location = new System.Drawing.Point(396, 11);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(60, 59);
-            this.button2.TabIndex = 2;
-            this.button2.Text = "SİL";
-            this.button2.UseVisualStyleBackColor = true;
-            this.button2.Click += new System.EventHandler(this.button2_Click);
-            // 
-            // button9
-            // 
-            this.button9.Enabled = false;
-            this.button9.Location = new System.Drawing.Point(376, 76);
-            this.button9.Name = "button9";
-            this.button9.Size = new System.Drawing.Size(80, 54);
-            this.button9.TabIndex = 2;
-            this.button9.Text = "İPTAL";
-            this.button9.UseVisualStyleBackColor = true;
-            this.button9.Click += new System.EventHandler(this.button9_Click);
-            // 
-            // button1
-            // 
-            this.button1.Location = new System.Drawing.Point(264, 11);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(60, 59);
-            this.button1.TabIndex = 2;
-            this.button1.Text = "EKLE";
-            this.button1.UseVisualStyleBackColor = true;
-            this.button1.Click += new System.EventHandler(this.button1_Click);
-            // 
-            // textBox2
-            // 
-            this.textBox2.Location = new System.Drawing.Point(79, 77);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(179, 22);
-            this.textBox2.TabIndex = 1;
-            // 
-            // textBox1
-            // 
-            this.textBox1.Location = new System.Drawing.Point(79, 50);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(179, 22);
-            this.textBox1.TabIndex = 1;
-            // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(6, 107);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(38, 16);
-            this.label4.TabIndex = 0;
-            this.label4.Text = "Sınıf :";
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(6, 80);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(53, 16);
-            this.label2.TabIndex = 0;
-            this.label2.Text = "Soyad :";
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(6, 55);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(30, 16);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "Ad :";
-            // 
-            // label15
-            // 
-            this.label15.AutoSize = true;
-            this.label15.Location = new System.Drawing.Point(19, 439);
-            this.label15.Name = "label15";
-            this.label15.Size = new System.Drawing.Size(138, 16);
-            this.label15.TabIndex = 2;
-            this.label15.Text = "Kayıtlı Öğrenci Sayısı :";
-            // 
-            // label16
-            // 
-            this.label16.AutoSize = true;
-            this.label16.Location = new System.Drawing.Point(190, 439);
-            this.label16.Name = "label16";
-            this.label16.Size = new System.Drawing.Size(0, 16);
-            this.label16.TabIndex = 2;
-            // 
-            // button10
-            // 
-            this.button10.Location = new System.Drawing.Point(406, 426);
-            this.button10.Name = "button10";
-            this.button10.Size = new System.Drawing.Size(63, 43);
-            this.button10.TabIndex = 3;
-            this.button10.Text = "<<<<";
-            this.button10.UseVisualStyleBackColor = true;
-            this.button10.Click += new System.EventHandler(this.button10_Click);
-            // 
-            // groupBox3
-            // 
-            this.groupBox3.Controls.Add(this.listView1);
-            this.groupBox3.Location = new System.Drawing.Point(522, 13);
-            this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Size = new System.Drawing.Size(689, 456);
-            this.groupBox3.TabIndex = 4;
-            this.groupBox3.TabStop = false;
-            this.groupBox3.Text = "Öğrenci Listesi";
-            // 
-            // listView1
-            // 
-            this.listView1.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
-            this.columnHeader1,
-            this.columnHeader2,
-            this.columnHeader3,
-            this.columnHeader4});
-            this.listView1.FullRowSelect = true;
-            this.listView1.GridLines = true;
-            this.listView1.HideSelection = false;
-            this.listView1.Location = new System.Drawing.Point(18, 33);
-            this.listView1.MultiSelect = false;
-            this.listView1.Name = "listView1";
-            this.listView1.Size = new System.Drawing.Size(657, 417);
-            this.listView1.TabIndex = 0;
-            this.listView1.UseCompatibleStateImageBehavior = false;
-            this.listView1.View = System.Windows.Forms.View.Details;
-            this.listView1.SelectedIndexChanged += new System.EventHandler(this.listView1_SelectedIndexChanged);
-            // 
-            // columnHeader1
-            // 
-            this.columnHeader1.Text = "No";
-            this.columnHeader1.Width = 80;
-            // 
-            // columnHeader2
-            // 
-            this.columnHeader2.Text = "Ad";
-            this.columnHeader2.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.columnHeader2.Width = 150;
-            // 
-            // columnHeader3
-            // 
-            this.columnHeader3.Text = "Soyad";
-            this.columnHeader3.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.columnHeader3.Width = 150;
-            // 
-            // columnHeader4
-            // 
-            this.columnHeader4.Text = "Sınıf";
-            this.columnHeader4.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.columnHeader4.Width = 100;
-            // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))), System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label6.ForeColor = System.Drawing.Color.DarkRed;
-            this.label6.Location = new System.Drawing.Point(6, 134);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(87, 25);
-            this.label6.TabIndex = 0;
-            this.label6.Text = "Soyad :";
-            // 
-            // label8
-            // 
-            this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))), System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label8.ForeColor = System.Drawing.Color.DarkRed;
-            this.label8.Location = new System.Drawing.Point(6, 75);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(52, 25);
-            this.label8.TabIndex = 0;
-            this.label8.Text = "No :";
-            // 
-            // label13
-            // 
-            this.label13.AutoSize = true;
-            this.label13.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))), System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label13.ForeColor = System.Drawing.Color.DarkRed;
-            this.label13.Location = new System.Drawing.Point(6, 41);
-            this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(107, 25);
-            this.label13.TabIndex = 0;
-            this.label13.Text = "Kayıt No :";
-            // 
-            // labelsoyad
-            // 
-            this.labelsoyad.AutoSize = true;
-            this.labelsoyad.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.labelsoyad.Location = new System.Drawing.Point(144, 135);
-            this.labelsoyad.Name = "labelsoyad";
-            this.labelsoyad.Size = new System.Drawing.Size(0, 25);
-            this.labelsoyad.TabIndex = 0;
-            // 
-            // labelno
-            // 
-            this.labelno.AutoSize = true;
-            this.labelno.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.labelno.Location = new System.Drawing.Point(144, 73);
-            this.labelno.Name = "labelno";
-            this.labelno.Size = new System.Drawing.Size(0, 25);
-            this.labelno.TabIndex = 0;
-            // 
-            // labelkayitno
-            // 
-            this.labelkayitno.AutoSize = true;
-            this.labelkayitno.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.labelkayitno.Location = new System.Drawing.Point(144, 41);
-            this.labelkayitno.Name = "labelkayitno";
-            this.labelkayitno.Size = new System.Drawing.Size(0, 25);
-            this.labelkayitno.TabIndex = 0;
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))), System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label5.ForeColor = System.Drawing.Color.DarkRed;
-            this.label5.Location = new System.Drawing.Point(6, 104);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(52, 25);
-            this.label5.TabIndex = 0;
-            this.label5.Text = "Ad :";
-            // 
-            // labelad
-            // 
-            this.labelad.AutoSize = true;
-            this.labelad.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.labelad.Location = new System.Drawing.Point(144, 105);
-            this.labelad.Name = "labelad";
-            this.labelad.Size = new System.Drawing.Size(0, 25);
-            this.labelad.TabIndex = 0;
-            // 
-            // button5
-            // 
-            this.button5.Enabled = false;
-            this.button5.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            this.button5.Location = new System.Drawing.Point(11, 201);
-            this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(90, 52);
-            this.button5.TabIndex = 2;
-            this.button5.Text = "İLK KAYIT";
-            this.button5.UseVisualStyleBackColor = true;
-            this.button5.Click += new System.EventHandler(this.button5_Click);
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))), System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label7.ForeColor = System.Drawing.Color.DarkRed;
-            this.label7.Location = new System.Drawing.Point(6, 165);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(68, 25);
-            this.label7.TabIndex = 0;
-            this.label7.Text = "Sınıf :";
-            // 
-            // button6
-            // 
-            this.button6.Enabled = false;
-            this.button6.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            this.button6.Location = new System.Drawing.Point(118, 201);
-            this.button6.Name = "button6";
-            this.button6.Size = new System.Drawing.Size(100, 52);
-            this.button6.TabIndex = 2;
-            this.button6.Text = "ÖNCEKİ KAYIT";
-            this.button6.UseVisualStyleBackColor = true;
-            this.button6.Click += new System.EventHandler(this.button6_Click);
-            // 
-            // labelsinif
-            // 
-            this.labelsinif.AutoSize = true;
-            this.labelsinif.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.labelsinif.Location = new System.Drawing.Point(144, 166);
-            this.labelsinif.Name = "labelsinif";
-            this.labelsinif.Size = new System.Drawing.Size(0, 25);
-            this.labelsinif.TabIndex = 0;
-            // 
-            // button7
-            // 
-            this.button7.Enabled = false;
-            this.button7.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            this.button7.Location = new System.Drawing.Point(224, 201);
-            this.button7.Name = "button7";
-            this.button7.Size = new System.Drawing.Size(100, 52);
-            this.button7.TabIndex = 2;
-            this.button7.Text = "SONRAKİ KAYIT";
-            this.button7.UseVisualStyleBackColor = true;
-            this.button7.Click += new System.EventHandler(this.button7_Click);
-            // 
-            // button8
-            // 
-            this.button8.Enabled = false;
-            this.button8.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
-            this.button8.Location = new System.Drawing.Point(330, 201);
-            this.button8.Name = "button8";
-            this.button8.Size = new System.Drawing.Size(100, 52);
-            this.button8.TabIndex = 2;
-            this.button8.Text = "SON KAYIT";
-            this.button8.UseVisualStyleBackColor = true;
-            this.button8.Click += new System.EventHandler(this.button8_Click);
-            // 
-            // groupBox2
-            // 
-            this.groupBox2.Controls.Add(this.button8);
-            this.groupBox2.Controls.Add(this.button7);
-            this.groupBox2.Controls.Add(this.labelsinif);
-            this.groupBox2.Controls.Add(this.button6);
-            this.groupBox2.Controls.Add(this.label7);
-            this.groupBox2.Controls.Add(this.button5);
-            this.groupBox2.Controls.Add(this.labelad);
-            this.groupBox2.Controls.Add(this.label5);
-            this.groupBox2.Controls.Add(this.labelkayitno);
-            this.groupBox2.Controls.Add(this.labelno);
-            this.groupBox2.Controls.Add(this.labelsoyad);
-            this.groupBox2.Controls.Add(this.label13);
-            this.groupBox2.Controls.Add(this.label8);
-            this.groupBox2.Controls.Add(this.label6);
-            this.groupBox2.Location = new System.Drawing.Point(13, 161);
-            this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Size = new System.Drawing.Size(466, 259);
-            this.groupBox2.TabIndex = 1;
-            this.groupBox2.TabStop = false;
-            this.groupBox2.Text = "Bilgileri Göster";
+            this.comboBoxSinif.Location = new System.Drawing.Point(79, 103);
+            this.comboBoxSinif.Name = "comboBoxSinif";
+            this.comboBoxSinif.Size = new System.Drawing.Size(74, 24);
+            this.comboBoxSinif.TabIndex = 3;
+            // 
+            // textBoxNo
+            // 
+            this.textBoxNo.Location = new System.Drawing.Point(79, 24);
+            this.textBoxNo.Name = "textBoxNo";
+            this.textBoxNo.Size = new System.Drawing.Size(74, 22);
+            this.textBoxNo.TabIndex = 1;
+            // 
+            // labelGirisNo
+            // 
+            this.labelGirisNo.AutoSize = true;
+            this.labelGirisNo.Location = new System.Drawing.Point(6, 26);
+            this.labelGirisNo.Name = "labelGirisNo";
+            this.labelGirisNo.Size = new System.Drawing.Size(31, 16);
+            this.labelGirisNo.TabIndex = 0;
+            this.labelGirisNo.Text = "No :";
+            // 
+            // buttonGuncelle
+            // 
+            this.buttonGuncelle.Enabled = false;
+            this.buttonGuncelle.Location = new System.Drawing.Point(264, 76);
+            this.buttonGuncelle.Name = "buttonGuncelle";
+            this.buttonGuncelle.Size = new System.Drawing.Size(106, 54);
+            this.buttonGuncelle.TabIndex = 2;
+            this.buttonGuncelle.Text = "GÜNCELLE";
+            this.buttonGuncelle.UseVisualStyleBackColor = true;
+            this.buttonGuncelle.Click += new System.EventHandler(this.buttonGuncelle_Click);
+            // 
+            // buttonAra
+            // 
+            this.buttonAra.Location = new System.Drawing.Point(330, 11);
+            this.buttonAra.Name = "buttonAra";
+            this.buttonAra.Size = new System.Drawing.Size(60, 59);
+            this.buttonAra.TabIndex = 2;
+            this.buttonAra.Text = "ARA";
+            this.buttonAra.UseVisualStyleBackColor = true;
+            this.buttonAra.Click += new System.EventHandler(this.buttonAra_Click);
+            // 
+            // buttonSil
+            // 
+            this.buttonSil.Location = new System.Drawing.Point(396, 11);
+            this.buttonSil.Name = "buttonSil";
+            this.buttonSil.Size = new System.Drawing.Size(60, 59);
+            this.buttonSil.TabIndex = 2;
+            this.buttonSil.Text = "SİL";
+            this.buttonSil.UseVisualStyleBackColor = true;
+            this.buttonSil.Click += new System.EventHandler(this.buttonSil_Click);
+            // 
+            // buttonIptal
+            // 
+            this.buttonIptal.Enabled = false;
+            this.buttonIptal.Location = new System.Drawing.Point(376, 76);
+            this.buttonIptal.Name = "buttonIptal";
+            this.buttonIptal.Size = new System.Drawing.Size(80, 54);
+            this.buttonIptal.TabIndex = 2;
+            this.buttonIptal.Text = "İPTAL";
+            this.buttonIptal.UseVisualStyleBackColor = true;
+            this.buttonIptal.Click += new System.EventHandler(this.buttonIptal_Click);
+            // 
+            // buttonEkle
+            // 
+            this.buttonEkle.Location = new System.Drawing.Point(264, 11);
+            this.buttonEkle.Name = "buttonEkle";
+            this.buttonEkle.Size = new System.Drawing.Size(60, 59);
+            this.buttonEkle.TabIndex = 2;
+            this.buttonEkle.Text = "EKLE";
+            this.buttonEkle.UseVisualStyleBackColor = true;
+            this.buttonEkle.Click += new System.EventHandler(this.buttonEkle_Click);
+            // 
+            // textBoxSoyad
+            // 
+            this.textBoxSoyad.Location = new System.Drawing.Point(79, 77);
+            this.textBoxSoyad.Name = "textBoxSoyad";
+            this.textBoxSoyad.Size = new System.Drawing.Size(179, 22);
+            this.textBoxSoyad.TabIndex = 1;
+            // 
+            // textBoxAd
+            // 
+            this.textBoxAd.Location = new System.Drawing.Point(79, 50);
+            this.textBoxAd.Name = "textBoxAd";
+            this.textBoxAd.Size = new System.Drawing.Size(179, 22);
+            this.textBoxAd.TabIndex = 1;
+            // 
+            // labelGirisSinif
+            // 
+            this.labelGirisSinif.AutoSize = true;
+            this.labelGirisSinif.Location = new System.Drawing.Point(6, 107);
+            this.labelGirisSinif.Name = "labelGirisSinif";
+            this.labelGirisSinif.Size = new System.Drawing.Size(38, 16);
+            this.labelGirisSinif.TabIndex = 0;
+            this.labelGirisSinif.Text = "Sınıf :";
+            // 
+            // labelGirisSoyad
+            // 
+            this.labelGirisSoyad.AutoSize = true;
+            this.labelGirisSoyad.Location = new System.Drawing.Point(6, 80);
+            this.labelGirisSoyad.Name = "labelGirisSoyad";
+            this.labelGirisSoyad.Size = new System.Drawing.Size(53, 16);
+            this.labelGirisSoyad.TabIndex = 0;
+            this.labelGirisSoyad.Text = "Soyad :";
+            // 
+            // labelGirisAd
+            // 
+            this.labelGirisAd.AutoSize = true;
+            this.labelGirisAd.Location = new System.Drawing.Point(6, 55);
+            this.labelGirisAd.Name = "labelGirisAd";
+            this.labelGirisAd.Size = new System.Drawing.Size(30, 16);
+            this.labelGirisAd.TabIndex = 0;
+            this.labelGirisAd.Text = "Ad :";
+            // 
+            // labelSayiBaslik
+            // 
+            this.labelSayiBaslik.AutoSize = true;
+            this.labelSayiBaslik.Location = new System.Drawing.Point(19, 439);
+            this.labelSayiBaslik.Name = "labelSayiBaslik";
+            this.labelSayiBaslik.Size = new System.Drawing.Size(138, 16);
+            this.labelSayiBaslik.TabIndex = 2;
+            this.labelSayiBaslik.Text = "Kayıtlı Öğrenci Sayısı :";
+            // 
+            // labelOgrenciSayisi
+            // 
+            this.labelOgrenciSayisi.AutoSize = true;
+            this.labelOgrenciSayisi.Location = new System.Drawing.Point(190, 439);
+            this.labelOgrenciSayisi.Name = "labelOgrenciSayisi";
+            this.labelOgrenciSayisi.Size = new System.Drawing.Size(0, 16);
+            this.labelOgrenciSayisi.TabIndex = 2;
+            // 
+            // buttonListeyiGizle
+            // 
+            this.buttonListeyiGizle.Location = new System.Drawing.Point(406, 426);
+            this.buttonListeyiGizle.Name = "buttonListeyiGizle";
+            this.buttonListeyiGizle.Size = new System.Drawing.Size(63, 43);
+            this.buttonListeyiGizle.TabIndex = 3;
+            this.buttonListeyiGizle.Text = "<<<<";
+            this.buttonListeyiGizle.UseVisualStyleBackColor = true;
+            this.buttonListeyiGizle.Click += new System.EventHandler(this.buttonListeyiGizle_Click);
+            // 
+            // groupBoxListe
+            // 
+            this.groupBoxListe.Controls.Add(this.listViewOgrenciler);
+            this.groupBoxListe.Location = new System.Drawing.Point(522, 13);
+            this.groupBoxListe.Name = "groupBoxListe";
+            this.groupBoxListe.Size = new System.Drawing.Size(689, 456);
+            this.groupBoxListe.TabIndex = 4;
+            this.groupBoxListe.TabStop = false;
+            this.groupBoxListe.Text = "Öğrenci Listesi";
+            // 
+            // listViewOgrenciler
+            // 
+            this.listViewOgrenciler.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
+            this.columnHeaderNo,
+            this.columnHeaderAd,
+            this.columnHeaderSoyad,
+            this.columnHeaderSinif});
+            this.listViewOgrenciler.FullRowSelect = true;
+            this.listViewOgrenciler.GridLines = true;
+            this.listViewOgrenciler.HideSelection = false;
+            this.listViewOgrenciler.Location = new System.Drawing.Point(18, 33);
+            this.listViewOgrenciler.MultiSelect = false;
+            this.listViewOgrenciler.Name = "listViewOgrenciler";
+            this.listViewOgrenciler.Size = new System.Drawing.Size(657, 417);
+            this.listViewOgrenciler.TabIndex = 0;
+            this.listViewOgrenciler.UseCompatibleStateImageBehavior = false;
+            this.listViewOgrenciler.View = System.Windows.Forms.View.Details;
+            this.listViewOgrenciler.SelectedIndexChanged += new System.EventHandler(this.listViewOgrenciler_SelectedIndexChanged);
+            // 
+            // columnHeaderNo
+            // 
+            this.columnHeaderNo.Text = "No";
+            this.columnHeaderNo.Width = 80;
+            // 
+            // columnHeaderAd
+            // 
+            this.columnHeaderAd.Text = "Ad";
+            this.columnHeaderAd.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            this.columnHeaderAd.Width = 150;
+            // 
+            // columnHeaderSoyad
+            // 
+            this.columnHeaderSoyad.Text = "Soyad";
+            this.columnHeaderSoyad.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            this.columnHeaderSoyad.Width = 150;
+            // 
+            // columnHeaderSinif
+            // 
+            this.columnHeaderSinif.Text = "Sınıf";
+            this.columnHeaderSinif.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            this.columnHeaderSinif.Width = 100;
+            // 
+            // labelSoyadBaslik
+            // 
+            this.labelSoyadBaslik.AutoSize = true;
+            this.labelSoyadBaslik.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))), System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.labelSoyadBaslik.ForeColor = System.Drawing.Color.DarkRed;
+            this.labelSoyadBaslik.Location = new System.Drawing.Point(6, 134);
+            this.labelSoyadBaslik.Name = "labelSoyadBaslik";
+            this.labelSoyadBaslik.Size = new System.Drawing.Size(87, 25);
+            this.labelSoyadBaslik.TabIndex = 0;
+            this.labelSoyadBaslik.Text = "Soyad :";
+            // 
+            // labelNoBaslik
+            // 
+            this.labelNoBaslik.AutoSize = true;
+            this.labelNoBaslik.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))), System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.labelNoBaslik.ForeColor = System.Drawing.Color.DarkRed;
+            this.labelNoBaslik.Location = new System.Drawing.Point(6, 75);
+            this.labelNoBaslik.Name = "labelNoBaslik";
+            this.labelNoBaslik.Size = new System.Drawing.Size(52, 25);
+            this.labelNoBaslik.TabIndex = 0;
+            this.labelNoBaslik.Text = "No :";
+            // 
+            // labelKayitNoBaslik
+            // 
+            this.labelKayitNoBaslik.AutoSize = true;
+            this.labelKayitNoBaslik.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))), System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.labelKayitNoBaslik.ForeColor = System.Drawing.Color.DarkRed;
+            this.labelKayitNoBaslik.Location = new System.Drawing.Point(6, 41);
+            this.labelKayitNoBaslik.Name = "labelKayitNoBaslik";
+            this.labelKayitNoBaslik.Size = new System.Drawing.Size(107, 25);
+            this.labelKayitNoBaslik.TabIndex = 0;
+            this.labelKayitNoBaslik.Text = "Kayıt No :";
+            // 
+            // labelSoyad
+            // 
+            this.labelSoyad.AutoSize = true;
+            this.labelSoyad.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.labelSoyad.Location = new System.Drawing.Point(144, 135);
+            this.labelSoyad.Name = "labelSoyad";
+            this.labelSoyad.Size = new System.Drawing.Size(0, 25);
+            this.labelSoyad.TabIndex = 0;
+            // 
+            // labelNo
+            // 
+            this.labelNo.AutoSize = true;
+            this.labelNo.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.labelNo.Location = new System.Drawing.Point(144, 73);
+            this.labelNo.Name = "labelNo";
+            this.labelNo.Size = new System.Drawing.Size(0, 25);
+            this.labelNo.TabIndex = 0;
+            // 
+            // labelKayitNo
+            // 
+            this.labelKayitNo.AutoSize = true;
+            this.labelKayitNo.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.labelKayitNo.Location = new System.Drawing.Point(144, 41);
+            this.labelKayitNo.Name = "labelKayitNo";
+            this.labelKayitNo.Size = new System.Drawing.Size(0, 25);
+            this.labelKayitNo.TabIndex = 0;
+            // 
+            // labelAdBaslik
+            // 
+            this.labelAdBaslik.AutoSize = true;
+            this.labelAdBaslik.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))), System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.labelAdBaslik.ForeColor = System.Drawing.Color.DarkRed;
+            this.labelAdBaslik.Location = new System.Drawing.Point(6, 104);
+            this.labelAdBaslik.Name = "labelAdBaslik";
+            this.labelAdBaslik.Size = new System.Drawing.Size(52, 25);
+            this.labelAdBaslik.TabIndex = 0;
+            this.labelAdBaslik.Text = "Ad :";
+            // 
+            // labelAd
+            // 
+            this.labelAd.AutoSize = true;
+            this.labelAd.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.labelAd.Location = new System.Drawing.Point(144, 105);
+            this.labelAd.Name = "labelAd";
+            this.labelAd.Size = new System.Drawing.Size(0, 25);
+            this.labelAd.TabIndex = 0;
+            // 
+            // buttonIlkKayit
+            // 
+            this.buttonIlkKayit.Enabled = false;
+            this.buttonIlkKayit.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
+            this.buttonIlkKayit.Location = new System.Drawing.Point(11, 201);
+            this.buttonIlkKayit.Name = "buttonIlkKayit";
+            this.buttonIlkKayit.Size = new System.Drawing.Size(90, 52);
+            this.buttonIlkKayit.TabIndex = 2;
+            this.buttonIlkKayit.Text = "İLK KAYIT";
+            this.buttonIlkKayit.UseVisualStyleBackColor = true;
+            this.buttonIlkKayit.Click += new System.EventHandler(this.buttonIlkKayit_Click);
+            // 
+            // labelSinifBaslik
+            // 
+            this.labelSinifBaslik.AutoSize = true;
+            this.labelSinifBaslik.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))), System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.labelSinifBaslik.ForeColor = System.Drawing.Color.DarkRed;
+            this.labelSinifBaslik.Location = new System.Drawing.Point(6, 165);
+            this.labelSinifBaslik.Name = "labelSinifBaslik";
+            this.labelSinifBaslik.Size = new System.Drawing.Size(68, 25);
+            this.labelSinifBaslik.TabIndex = 0;
+            this.labelSinifBaslik.Text = "Sınıf :";
+            // 
+            // buttonOncekiKayit
+            // 
+            this.buttonOncekiKayit.Enabled = false;
+            this.buttonOncekiKayit.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
+            this.buttonOncekiKayit.Location = new System.Drawing.Point(118, 201);
+            this.buttonOncekiKayit.Name = "buttonOncekiKayit";
+            this.buttonOncekiKayit.Size = new System.Drawing.Size(100, 52);
+            this.buttonOncekiKayit.TabIndex = 2;
+            this.buttonOncekiKayit.Text = "ÖNCEKİ KAYIT";
+            this.buttonOncekiKayit.UseVisualStyleBackColor = true;
+            this.buttonOncekiKayit.Click += new System.EventHandler(this.buttonOncekiKayit_Click);
+            // 
+            // labelSinif
+            // 
+            this.labelSinif.AutoSize = true;
+            this.labelSinif.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.labelSinif.Location = new System.Drawing.Point(144, 166);
+            this.labelSinif.Name = "labelSinif";
+            this.labelSinif.Size = new System.Drawing.Size(0, 25);
+            this.labelSinif.TabIndex = 0;
+            // 
+            // buttonSonrakiKayit
+            // 
+            this.buttonSonrakiKayit.Enabled = false;
+            this.buttonSonrakiKayit.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
+            this.buttonSonrakiKayit.Location = new System.Drawing.Point(224, 201);
+            this.buttonSonrakiKayit.Name = "buttonSonrakiKayit";
+            this.buttonSonrakiKayit.Size = new System.Drawing.Size(100, 52);
+            this.buttonSonrakiKayit.TabIndex = 2;
+            this.buttonSonrakiKayit.Text = "SONRAKİ KAYIT";
+            this.buttonSonrakiKayit.UseVisualStyleBackColor = true;
+            this.buttonSonrakiKayit.Click += new System.EventHandler(this.buttonSonrakiKayit_Click);
+            // 
+            // buttonSonKayit
+            // 
+            this.buttonSonKayit.Enabled = false;
+            this.buttonSonKayit.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
+            this.buttonSonKayit.Location = new System.Drawing.Point(330, 201);
+            this.buttonSonKayit.Name = "buttonSonKayit";
+            this.buttonSonKayit.Size = new System.Drawing.Size(100, 52);
+            this.buttonSonKayit.TabIndex = 2;
+            this.buttonSonKayit.Text = "SON KAYIT";
+            this.buttonSonKayit.UseVisualStyleBackColor = true;
+            this.buttonSonKayit.Click += new System.EventHandler(this.buttonSonKayit_Click);
+            // 
+            // groupBoxBilgiler
+            // 
+            this.groupBoxBilgiler.Controls.Add(this.buttonSonKayit);
+            this.groupBoxBilgiler.Controls.Add(this.buttonSonrakiKayit);
+            this.groupBoxBilgiler.Controls.Add(this.labelSinif);
+            this.groupBoxBilgiler.Controls.Add(this.buttonOncekiKayit);
+            this.groupBoxBilgiler.Controls.Add(this.labelSinifBaslik);
+            this.groupBoxBilgiler.Controls.Add(this.buttonIlkKayit);
+            this.groupBoxBilgiler.Controls.Add(this.labelAd);
+            this.groupBoxBilgiler.Controls.Add(this.labelAdBaslik);
+            this.groupBoxBilgiler.Controls.Add(this.labelKayitNo);
+            this.groupBoxBilgiler.Controls.Add(this.labelNo);
+            this.groupBoxBilgiler.Controls.Add(this.labelSoyad);
+            this.groupBoxBilgiler.Controls.Add(this.labelKayitNoBaslik);
+            this.groupBoxBilgiler.Controls.Add(this.labelNoBaslik);
+            this.groupBoxBilgiler.Controls.Add(this.labelSoyadBaslik);
+            this.groupBoxBilgiler.Location = new System.Drawing.Point(13, 161);
+            this.groupBoxBilgiler.Name = "groupBoxBilgiler";
+            this.groupBoxBilgiler.Size = new System.Drawing.Size(466, 259);
+            this.groupBoxBilgiler.TabIndex = 1;
+            this.groupBoxBilgiler.TabStop = false;
+            this.groupBoxBilgiler.Text = "Bilgileri Göster";
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1223, 477);
-            this.Controls.Add(this.groupBox3);
-            this.Controls.Add(this.button10);
-            this.Controls.Add(this.label16);
-            this.Controls.Add(this.label15);
-            this.Controls.Add(this.groupBox2);
-            this.Controls.Add(this.groupBox1);
+            this.Controls.Add(this.groupBoxListe);
+            this.Controls.Add(this.buttonListeyiGizle);
+            this.Controls.Add(this.labelOgrenciSayisi);
+            this.Controls.Add(this.labelSayiBaslik);
+            this.Controls.Add(this.groupBoxBilgiler);
+            this.Controls.Add(this.groupBoxOgrenci);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Name = "Form1";
             this.Text = "Öğrenci Kaydet";
             this.Load += new System.EventHandler(this.Form1_Load);
-            this.groupBox1.ResumeLayout(false);
-            this.groupBox1.PerformLayout();
-            this.groupBox3.ResumeLayout(false);
-            this.groupBox2.ResumeLayout(false);
-            this.groupBox2.PerformLayout();
+            this.groupBoxOgrenci.ResumeLayout(false);
+            this.groupBoxOgrenci.PerformLayout();
+            this.groupBoxListe.ResumeLayout(false);
+            this.groupBoxBilgiler.ResumeLayout(false);
+            this.groupBoxBilgiler.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -493,44 +493,44 @@
 
         #endregion
 
-        private System.Windows.Forms.GroupBox groupBox1;
-        private System.Windows.Forms.ComboBox comboBox1;
-        private System.Windows.Forms.TextBox textBox3;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.Button button4;
-        private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Label label15;
-        private System.Windows.Forms.Label label16;
-        private System.Windows.Forms.Button button9;
-        private System.Windows.Forms.Button button10;
-        private System.Windows.Forms.GroupBox groupBox3;
-        private System.Windows.Forms.ListView listView1;
-        private System.Windows.Forms.ColumnHeader columnHeader1;
-        private System.Windows.Forms.ColumnHeader columnHeader2;
-        private System.Windows.Forms.ColumnHeader columnHeader3;
-        private System.Windows.Forms.ColumnHeader columnHeader4;
-        private System.Windows.Forms.Label label6;
-        private System.Windows.Forms.Label label8;
-        private System.Windows.Forms.Label label13;
-        private System.Windows.Forms.Label labelsoyad;
-        private System.Windows.Forms.Label labelno;
-        private System.Windows.Forms.Label labelkayitno;
-        private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.Label labelad;
-        private System.Windows.Forms.Button button5;
-        private System.Windows.Forms.Label label7;
-        private System.Windows.Forms.Button button6;
-        private System.Windows.Forms.Label labelsinif;
-        private System.Windows.Forms.Button button7;
-        private System.Windows.Forms.Button button8;
-        private System.Windows.Forms.GroupBox groupBox2;
+        private System.Windows.Forms.GroupBox groupBoxOgrenci;
+        private System.Windows.Forms.ComboBox comboBoxSinif;
+        private System.Windows.Forms.TextBox textBoxNo;
+        private System.Windows.Forms.Label labelGirisNo;
+        private System.Windows.Forms.Button buttonGuncelle;
+        private System.Windows.Forms.Button buttonAra;
+        private System.Windows.Forms.Button buttonSil;
+        private System.Windows.Forms.Button buttonEkle;
+        private System.Windows.Forms.TextBox textBoxSoyad;
+        private System.Windows.Forms.TextBox textBoxAd;
+        private System.Windows.Forms.Label labelGirisSinif;
+        private System.Windows.Forms.Label labelGirisSoyad;
+        private System.Windows.Forms.Label labelGirisAd;
+        private System.Windows.Forms.Label labelSayiBaslik;
+        private System.Windows.Forms.Label labelOgrenciSayisi;
+        private System.Windows.Forms.Button buttonIptal;
+        private System.Windows.Forms.Button buttonListeyiGizle;
+        private System.Windows.Forms.GroupBox groupBoxListe;
+        private System.Windows.Forms.ListView listViewOgrenciler;
+        private System.Windows.Forms.ColumnHeader columnHeaderNo;
+        private System.Windows.Forms.ColumnHeader columnHeaderAd;
+        private System.Windows.Forms.ColumnHeader columnHeaderSoyad;
+        private System.Windows.Forms.ColumnHeader columnHeaderSinif;
+        private System.Windows.Forms.Label labelSoyadBaslik;
+        private System.Windows.Forms.Label labelNoBaslik;
+        private System.Windows.Forms.Label labelKayitNoBaslik;
+        private System.Windows.Forms.Label labelSoyad;
+        private System.Windows.Forms.Label labelNo;
+        private System.Windows.Forms.Label labelKayitNo;
+        private System.Windows.Forms.Label labelAdBaslik;
+        private System.Windows.Forms.Label labelAd;
+        private System.Windows.Forms.Button buttonIlkKayit;
+        private System.Windows.Forms.Label labelSinifBaslik;
+        private System.Windows.Forms.Button buttonOncekiKayit;
+        private System.Windows.Forms.Label labelSinif;
+        private System.Windows.Forms.Button buttonSonrakiKayit;
+        private System.Windows.Forms.Button buttonSonKayit;
+        private System.Windows.Forms.GroupBox groupBoxBilgiler;
     }
 }
 

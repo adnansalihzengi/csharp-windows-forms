@@ -22,230 +22,228 @@ namespace TrenUcreti
             
         }
 
-        private void radioButton1_CheckedChanged(object sender, EventArgs e)
+        private void radioButtonGebzeHalkali_CheckedChanged(object sender, EventArgs e)
         {
           
-            comboBox1.Items.Clear();
-            comboBox2.Items.Clear();
-            comboBox1.Items.Add("Gebze İstasyonu");
-            comboBox1.Items.Add("Darıca İstasyonu");
-            comboBox1.Items.Add("Osmangazi İstasyonu");
-            comboBox1.Items.Add("Fatih İstasyonu");
-            comboBox1.Items.Add("Çayırova İstasyonu");
-            comboBox1.Items.Add("Tuzla İstasyonu");
-            comboBox1.Items.Add("İçmeler İstasyonu");
-            comboBox1.Items.Add("Aydıntepe İstasyonu");
-            comboBox1.Items.Add("Güzelyalı İstasyonu");
-            comboBox1.Items.Add("Tersane İstasyonu");
-            comboBox1.Items.Add("Kaynarca İstasyonu");
-            comboBox1.Items.Add("Pendik İstasyonu");
-            comboBox1.Items.Add("Yunus İstasyonu");
-            comboBox1.Items.Add("Kartal İstasyonu");
-            comboBox1.Items.Add("Başak İstasyonu");
-            comboBox1.Items.Add("Atalar İstasyonu");
-            comboBox1.Items.Add("Cevizli İstasyonu");
-            comboBox1.Items.Add("Maltepe İstasyonu");
-            comboBox1.Items.Add("Süreyya Plajı İstasyonu");
-            comboBox1.Items.Add("İdealtepe İstasyonu");
-            comboBox1.Items.Add("Küçükyalı İstasyonu");
-            comboBox1.Items.Add("Bostancı İstasyonu");
-            comboBox1.Items.Add("Suadiye İstasyonu");
-            comboBox1.Items.Add("Erenköy İstasyonu");
-            comboBox1.Items.Add("Göztepe İstasyonu");
-            comboBox1.Items.Add("Feneryolu İstasyonu");
-            comboBox1.Items.Add("Söğütlüçeşme İstasyonu");
-            comboBox1.Items.Add("Ayrılık Çeşmesi İstasyonu");
-            comboBox1.Items.Add("Üsküdar İstasyonu");
-            comboBox1.Items.Add("Sirkeci İstasyonu");
-            comboBox1.Items.Add("Yenikapı İstasyonu");
-            comboBox1.Items.Add("Kazlıçeşme İstasyonu");
-            comboBox1.Items.Add("Zeytinburnu İstasyonu");
-            comboBox1.Items.Add("Yenimahalle İstasyonu");
-            comboBox1.Items.Add("Bakırköy İstasyonu");
-            comboBox1.Items.Add("Ataköy İstasyonu");
-            comboBox1.Items.Add("Yeşilyurt İstasyonu");
-            comboBox1.Items.Add("Yeşilköy İstasyonu");
-            comboBox1.Items.Add("Florya Akvaryum İstasyonu");
-            comboBox1.Items.Add("Florya İstasyonu");
-            comboBox1.Items.Add("Küçükçekmece İstasyonu");
-            comboBox1.Items.Add("Mustafa Kemal İstasyonu");
-            comboBox1.Items.Add("Halkalı İstasyonu");
+            comboBoxBinis.Items.Clear();
+            comboBoxInis.Items.Clear();
+            comboBoxBinis.Items.Add("Gebze İstasyonu");
+            comboBoxBinis.Items.Add("Darıca İstasyonu");
+            comboBoxBinis.Items.Add("Osmangazi İstasyonu");
+            comboBoxBinis.Items.Add("Fatih İstasyonu");
+            comboBoxBinis.Items.Add("Çayırova İstasyonu");
+            comboBoxBinis.Items.Add("Tuzla İstasyonu");
+            comboBoxBinis.Items.Add("İçmeler İstasyonu");
+            comboBoxBinis.Items.Add("Aydıntepe İstasyonu");
+            comboBoxBinis.Items.Add("Güzelyalı İstasyonu");
+            comboBoxBinis.Items.Add("Tersane İstasyonu");
+            comboBoxBinis.Items.Add("Kaynarca İstasyonu");
+            comboBoxBinis.Items.Add("Pendik İstasyonu");
+            comboBoxBinis.Items.Add("Yunus İstasyonu");
+            comboBoxBinis.Items.Add("Kartal İstasyonu");
+            comboBoxBinis.Items.Add("Başak İstasyonu");
+            comboBoxBinis.Items.Add("Atalar İstasyonu");
+            comboBoxBinis.Items.Add("Cevizli İstasyonu");
+            comboBoxBinis.Items.Add("Maltepe İstasyonu");
+            comboBoxBinis.Items.Add("Süreyya Plajı İstasyonu");
+            comboBoxBinis.Items.Add("İdealtepe İstasyonu");
+            comboBoxBinis.Items.Add("Küçükyalı İstasyonu");
+            comboBoxBinis.Items.Add("Bostancı İstasyonu");
+            comboBoxBinis.Items.Add("Suadiye İstasyonu");
+            comboBoxBinis.Items.Add("Erenköy İstasyonu");
+            comboBoxBinis.Items.Add("Göztepe İstasyonu");
+            comboBoxBinis.Items.Add("Feneryolu İstasyonu");
+            comboBoxBinis.Items.Add("Söğütlüçeşme İstasyonu");
+            comboBoxBinis.Items.Add("Ayrılık Çeşmesi İstasyonu");
+            comboBoxBinis.Items.Add("Üsküdar İstasyonu");
+            comboBoxBinis.Items.Add("Sirkeci İstasyonu");
+            comboBoxBinis.Items.Add("Yenikapı İstasyonu");
+            comboBoxBinis.Items.Add("Kazlıçeşme İstasyonu");
+            comboBoxBinis.Items.Add("Zeytinburnu İstasyonu");
+            comboBoxBinis.Items.Add("Yenimahalle İstasyonu");
+            comboBoxBinis.Items.Add("Bakırköy İstasyonu");
+            comboBoxBinis.Items.Add("Ataköy İstasyonu");
+            comboBoxBinis.Items.Add("Yeşilyurt İstasyonu");
+            comboBoxBinis.Items.Add("Yeşilköy İstasyonu");
+            comboBoxBinis.Items.Add("Florya Akvaryum İstasyonu");
+            comboBoxBinis.Items.Add("Florya İstasyonu");
+            comboBoxBinis.Items.Add("Küçükçekmece İstasyonu");
+            comboBoxBinis.Items.Add("Mustafa Kemal İstasyonu");
+            comboBoxBinis.Items.Add("Halkalı İstasyonu");
 
-            comboBox2.Items.Add("Gebze İstasyonu");
-            comboBox2.Items.Add("Darıca İstasyonu");
-            comboBox2.Items.Add("Osmangazi İstasyonu");
-            comboBox2.Items.Add("Fatih İstasyonu");
-            comboBox2.Items.Add("Çayırova İstasyonu");
-            comboBox2.Items.Add("Tuzla İstasyonu");
-            comboBox2.Items.Add("İçmeler İstasyonu");
-            comboBox2.Items.Add("Aydıntepe İstasyonu");
-            comboBox2.Items.Add("Güzelyalı İstasyonu");
-            comboBox2.Items.Add("Tersane İstasyonu");
-            comboBox2.Items.Add("Kaynarca İstasyonu");
-            comboBox2.Items.Add("Pendik İstasyonu");
-            comboBox2.Items.Add("Yunus İstasyonu");
-            comboBox2.Items.Add("Kartal İstasyonu");
-            comboBox2.Items.Add("Başak İstasyonu");
-            comboBox2.Items.Add("Atalar İstasyonu");
-            comboBox2.Items.Add("Cevizli İstasyonu");
-            comboBox2.Items.Add("Maltepe İstasyonu");
-            comboBox2.Items.Add("Süreyya Plajı İstasyonu");
-            comboBox2.Items.Add("İdealtepe İstasyonu");
-            comboBox2.Items.Add("Küçükyalı İstasyonu");
-            comboBox2.Items.Add("Bostancı İstasyonu");
-            comboBox2.Items.Add("Suadiye İstasyonu");
-            comboBox2.Items.Add("Erenköy İstasyonu");
-            comboBox2.Items.Add("Göztepe İstasyonu");
-            comboBox2.Items.Add("Feneryolu İstasyonu");
-            comboBox2.Items.Add("Söğütlüçeşme İstasyonu");
-            comboBox2.Items.Add("Ayrılık Çeşmesi İstasyonu");
-            comboBox2.Items.Add("Üsküdar İstasyonu");
-            comboBox2.Items.Add("Sirkeci İstasyonu");
-            comboBox2.Items.Add("Yenikapı İstasyonu");
-            comboBox2.Items.Add("Kazlıçeşme İstasyonu");
-            comboBox2.Items.Add("Zeytinburnu İstasyonu");
-            comboBox2.Items.Add("Yenimahalle İstasyonu");
-            comboBox2.Items.Add("Bakırköy İstasyonu");
-            comboBox2.Items.Add("Ataköy İstasyonu");
-            comboBox2.Items.Add("Yeşilyurt İstasyonu");
-            comboBox2.Items.Add("Yeşilköy İstasyonu");
-            comboBox2.Items.Add("Florya Akvaryum İstasyonu");
-            comboBox2.Items.Add("Florya İstasyonu");
-            comboBox2.Items.Add("Küçükçekmece İstasyonu");
-            comboBox2.Items.Add("Mustafa Kemal İstasyonu");
-            comboBox2.Items.Add("Halkalı İstasyonu");
+            comboBoxInis.Items.Add("Gebze İstasyonu");
+            comboBoxInis.Items.Add("Darıca İstasyonu");
+            comboBoxInis.Items.Add("Osmangazi İstasyonu");
+            comboBoxInis.Items.Add("Fatih İstasyonu");
+            comboBoxInis.Items.Add("Çayırova İstasyonu");
+            comboBoxInis.Items.Add("Tuzla İstasyonu");
+            comboBoxInis.Items.Add("İçmeler İstasyonu");
+            comboBoxInis.Items.Add("Aydıntepe İstasyonu");
+            comboBoxInis.Items.Add("Güzelyalı İstasyonu");
+            comboBoxInis.Items.Add("Tersane İstasyonu");
+            comboBoxInis.Items.Add("Kaynarca İstasyonu");
+            comboBoxInis.Items.Add("Pendik İstasyonu");
+            comboBoxInis.Items.Add("Yunus İstasyonu");
+            comboBoxInis.Items.Add("Kartal İstasyonu");
+            comboBoxInis.Items.Add("Başak İstasyonu");
+            comboBoxInis.Items.Add("Atalar İstasyonu");
+            comboBoxInis.Items.Add("Cevizli İstasyonu");
+            comboBoxInis.Items.Add("Maltepe İstasyonu");
+            comboBoxInis.Items.Add("Süreyya Plajı İstasyonu");
+            comboBoxInis.Items.Add("İdealtepe İstasyonu");
+            comboBoxInis.Items.Add("Küçükyalı İstasyonu");
+            comboBoxInis.Items.Add("Bostancı İstasyonu");
+            comboBoxInis.Items.Add("Suadiye İstasyonu");
+            comboBoxInis.Items.Add("Erenköy İstasyonu");
+            comboBoxInis.Items.Add("Göztepe İstasyonu");
+            comboBoxInis.Items.Add("Feneryolu İstasyonu");
+            comboBoxInis.Items.Add("Söğütlüçeşme İstasyonu");
+            comboBoxInis.Items.Add("Ayrılık Çeşmesi İstasyonu");
+            comboBoxInis.Items.Add("Üsküdar İstasyonu");
+            comboBoxInis.Items.Add("Sirkeci İstasyonu");
+            comboBoxInis.Items.Add("Yenikapı İstasyonu");
+            comboBoxInis.Items.Add("Kazlıçeşme İstasyonu");
+            comboBoxInis.Items.Add("Zeytinburnu İstasyonu");
+            comboBoxInis.Items.Add("Yenimahalle İstasyonu");
+            comboBoxInis.Items.Add("Bakırköy İstasyonu");
+            comboBoxInis.Items.Add("Ataköy İstasyonu");
+            comboBoxInis.Items.Add("Yeşilyurt İstasyonu");
+            comboBoxInis.Items.Add("Yeşilköy İstasyonu");
+            comboBoxInis.Items.Add("Florya Akvaryum İstasyonu");
+            comboBoxInis.Items.Add("Florya İstasyonu");
+            comboBoxInis.Items.Add("Küçükçekmece İstasyonu");
+            comboBoxInis.Items.Add("Mustafa Kemal İstasyonu");
+            comboBoxInis.Items.Add("Halkalı İstasyonu");
 
 
         }
 
-        private void radioButton2_CheckedChanged(object sender, EventArgs e)
+        private void radioButtonHalkaliGebze_CheckedChanged(object sender, EventArgs e)
         {
-            comboBox1.Items.Clear();
-            comboBox2.Items.Clear();
-            comboBox1.Items.Add("Halkalı İstasyonu");
-            comboBox1.Items.Add("Mustafa Kemal İstasyonu");
-            comboBox1.Items.Add("Küçükçekmece İstasyonu");
-            comboBox1.Items.Add("Halkalı İstasyonu");
-            comboBox1.Items.Add("Florya İstasyonu");
-            comboBox1.Items.Add("Florya Akvaryum İstasyonu");
-            comboBox1.Items.Add("Yeşilköy İstasyonu");
-            comboBox1.Items.Add("Yeşilyurt İstasyonu");
-            comboBox1.Items.Add("Ataköy İstasyonu");
-            comboBox1.Items.Add("Bakırköy İstasyonu");
-            comboBox1.Items.Add("Yenimahalle İstasyonu");
-            comboBox1.Items.Add("Zeytinburnu İstasyonu");
-            comboBox1.Items.Add("Kazlıçeşme İstasyonu");
-            comboBox1.Items.Add("Yenikapı İstasyonu");
-            comboBox1.Items.Add("Sirkeci İstasyonu");
-            comboBox1.Items.Add("Üsküdar İstasyonu");
-            comboBox1.Items.Add("Ayrılık Çeşmesi İstasyonu");
-            comboBox1.Items.Add("Söğütlüçeşme İstasyonu");
-            comboBox1.Items.Add("Feneryolu İstasyonu");
-            comboBox1.Items.Add("Göztepe İstasyonu");
-            comboBox1.Items.Add("Erenköy İstasyonu");
-            comboBox1.Items.Add("Suadiye İstasyonu");
-            comboBox1.Items.Add("Bostancı İstasyonu");
-            comboBox1.Items.Add("Küçükyalı İstasyonu");
-            comboBox1.Items.Add("İdealtepe İstasyonu");
-            comboBox1.Items.Add("Süreyya Plajı İstasyonu");
-            comboBox1.Items.Add("Maltepe İstasyonu");
-            comboBox1.Items.Add("Cevizli İstasyonu");
-            comboBox1.Items.Add("Atalar İstasyonu");
-            comboBox1.Items.Add("Başak İstasyonu");
-            comboBox1.Items.Add("Kartal İstasyonu");
-            comboBox1.Items.Add("Yunus İstasyonu");
-            comboBox1.Items.Add("Pendik İstasyonu");
-            comboBox1.Items.Add("Kaynarca İstasyonu");
-            comboBox1.Items.Add("Tersane İstasyonu");
-            comboBox1.Items.Add("Güzelyalı İstasyonu");
-            comboBox1.Items.Add("Aydıntepe İstasyonu");
-            comboBox1.Items.Add("İçmeler İstasyonu");
-            comboBox1.Items.Add("Tuzla İstasyonu");
-            comboBox1.Items.Add("Çayırova İstasyonu");
-            comboBox1.Items.Add("Fatih İstasyonu");
-            comboBox1.Items.Add("Osmangazi İstasyonu");
-            comboBox1.Items.Add("Darıca İstasyonu");
-            comboBox1.Items.Add("Gebze İstasyonu");
+            comboBoxBinis.Items.Clear();
+            comboBoxInis.Items.Clear();
+            comboBoxBinis.Items.Add("Halkalı İstasyonu");
+            comboBoxBinis.Items.Add("Mustafa Kemal İstasyonu");
+            comboBoxBinis.Items.Add("Küçükçekmece İstasyonu");
+            comboBoxBinis.Items.Add("Florya İstasyonu");
+            comboBoxBinis.Items.Add("Florya Akvaryum İstasyonu");
+            comboBoxBinis.Items.Add("Yeşilköy İstasyonu");
+            comboBoxBinis.Items.Add("Yeşilyurt İstasyonu");
+            comboBoxBinis.Items.Add("Ataköy İstasyonu");
+            comboBoxBinis.Items.Add("Bakırköy İstasyonu");
+            comboBoxBinis.Items.Add("Yenimahalle İstasyonu");
+            comboBoxBinis.Items.Add("Zeytinburnu İstasyonu");
+            comboBoxBinis.Items.Add("Kazlıçeşme İstasyonu");
+            comboBoxBinis.Items.Add("Yenikapı İstasyonu");
+            comboBoxBinis.Items.Add("Sirkeci İstasyonu");
+            comboBoxBinis.Items.Add("Üsküdar İstasyonu");
+            comboBoxBinis.Items.Add("Ayrılık Çeşmesi İstasyonu");
+            comboBoxBinis.Items.Add("Söğütlüçeşme İstasyonu");
+            comboBoxBinis.Items.Add("Feneryolu İstasyonu");
+            comboBoxBinis.Items.Add("Göztepe İstasyonu");
+            comboBoxBinis.Items.Add("Erenköy İstasyonu");
+            comboBoxBinis.Items.Add("Suadiye İstasyonu");
+            comboBoxBinis.Items.Add("Bostancı İstasyonu");
+            comboBoxBinis.Items.Add("Küçükyalı İstasyonu");
+            comboBoxBinis.Items.Add("İdealtepe İstasyonu");
+            comboBoxBinis.Items.Add("Süreyya Plajı İstasyonu");
+            comboBoxBinis.Items.Add("Maltepe İstasyonu");
+            comboBoxBinis.Items.Add("Cevizli İstasyonu");
+            comboBoxBinis.Items.Add("Atalar İstasyonu");
+            comboBoxBinis.Items.Add("Başak İstasyonu");
+            comboBoxBinis.Items.Add("Kartal İstasyonu");
+            comboBoxBinis.Items.Add("Yunus İstasyonu");
+            comboBoxBinis.Items.Add("Pendik İstasyonu");
+            comboBoxBinis.Items.Add("Kaynarca İstasyonu");
+            comboBoxBinis.Items.Add("Tersane İstasyonu");
+            comboBoxBinis.Items.Add("Güzelyalı İstasyonu");
+            comboBoxBinis.Items.Add("Aydıntepe İstasyonu");
+            comboBoxBinis.Items.Add("İçmeler İstasyonu");
+            comboBoxBinis.Items.Add("Tuzla İstasyonu");
+            comboBoxBinis.Items.Add("Çayırova İstasyonu");
+            comboBoxBinis.Items.Add("Fatih İstasyonu");
+            comboBoxBinis.Items.Add("Osmangazi İstasyonu");
+            comboBoxBinis.Items.Add("Darıca İstasyonu");
+            comboBoxBinis.Items.Add("Gebze İstasyonu");
 
-            comboBox2.Items.Add("Halkalı İstasyonu");
-            comboBox2.Items.Add("Mustafa Kemal İstasyonu");
-            comboBox2.Items.Add("Küçükçekmece İstasyonu");
-            comboBox2.Items.Add("Halkalı İstasyonu");
-            comboBox2.Items.Add("Florya İstasyonu");
-            comboBox2.Items.Add("Florya Akvaryum İstasyonu");
-            comboBox2.Items.Add("Yeşilköy İstasyonu");
-            comboBox2.Items.Add("Yeşilyurt İstasyonu");
-            comboBox2.Items.Add("Ataköy İstasyonu");
-            comboBox2.Items.Add("Bakırköy İstasyonu");
-            comboBox2.Items.Add("Yenimahalle İstasyonu");
-            comboBox2.Items.Add("Zeytinburnu İstasyonu");
-            comboBox2.Items.Add("Kazlıçeşme İstasyonu");
-            comboBox2.Items.Add("Yenikapı İstasyonu");
-            comboBox2.Items.Add("Sirkeci İstasyonu");
-            comboBox2.Items.Add("Üsküdar İstasyonu");
-            comboBox2.Items.Add("Ayrılık Çeşmesi İstasyonu");
-            comboBox2.Items.Add("Söğütlüçeşme İstasyonu");
-            comboBox2.Items.Add("Feneryolu İstasyonu");
-            comboBox2.Items.Add("Göztepe İstasyonu");
-            comboBox2.Items.Add("Erenköy İstasyonu");
-            comboBox2.Items.Add("Suadiye İstasyonu");
-            comboBox2.Items.Add("Bostancı İstasyonu");
-            comboBox2.Items.Add("Küçükyalı İstasyonu");
-            comboBox2.Items.Add("İdealtepe İstasyonu");
-            comboBox2.Items.Add("Süreyya Plajı İstasyonu");
-            comboBox2.Items.Add("Maltepe İstasyonu");
-            comboBox2.Items.Add("Cevizli İstasyonu");
-            comboBox2.Items.Add("Atalar İstasyonu");
-            comboBox2.Items.Add("Başak İstasyonu");
-            comboBox2.Items.Add("Kartal İstasyonu");
-            comboBox2.Items.Add("Yunus İstasyonu");
-            comboBox2.Items.Add("Pendik İstasyonu");
-            comboBox2.Items.Add("Kaynarca İstasyonu");
-            comboBox2.Items.Add("Tersane İstasyonu");
-            comboBox2.Items.Add("Güzelyalı İstasyonu");
-            comboBox2.Items.Add("Aydıntepe İstasyonu");
-            comboBox2.Items.Add("İçmeler İstasyonu");
-            comboBox2.Items.Add("Tuzla İstasyonu");
-            comboBox2.Items.Add("Çayırova İstasyonu");
-            comboBox2.Items.Add("Fatih İstasyonu");
-            comboBox2.Items.Add("Osmangazi İstasyonu");
-            comboBox2.Items.Add("Darıca İstasyonu");
-            comboBox2.Items.Add("Gebze İstasyonu");
+            comboBoxInis.Items.Add("Halkalı İstasyonu");
+            comboBoxInis.Items.Add("Mustafa Kemal İstasyonu");
+            comboBoxInis.Items.Add("Küçükçekmece İstasyonu");
+            comboBoxInis.Items.Add("Florya İstasyonu");
+            comboBoxInis.Items.Add("Florya Akvaryum İstasyonu");
+            comboBoxInis.Items.Add("Yeşilköy İstasyonu");
+            comboBoxInis.Items.Add("Yeşilyurt İstasyonu");
+            comboBoxInis.Items.Add("Ataköy İstasyonu");
+            comboBoxInis.Items.Add("Bakırköy İstasyonu");
+            comboBoxInis.Items.Add("Yenimahalle İstasyonu");
+            comboBoxInis.Items.Add("Zeytinburnu İstasyonu");
+            comboBoxInis.Items.Add("Kazlıçeşme İstasyonu");
+            comboBoxInis.Items.Add("Yenikapı İstasyonu");
+            comboBoxInis.Items.Add("Sirkeci İstasyonu");
+            comboBoxInis.Items.Add("Üsküdar İstasyonu");
+            comboBoxInis.Items.Add("Ayrılık Çeşmesi İstasyonu");
+            comboBoxInis.Items.Add("Söğütlüçeşme İstasyonu");
+            comboBoxInis.Items.Add("Feneryolu İstasyonu");
+            comboBoxInis.Items.Add("Göztepe İstasyonu");
+            comboBoxInis.Items.Add("Erenköy İstasyonu");
+            comboBoxInis.Items.Add("Suadiye İstasyonu");
+            comboBoxInis.Items.Add("Bostancı İstasyonu");
+            comboBoxInis.Items.Add("Küçükyalı İstasyonu");
+            comboBoxInis.Items.Add("İdealtepe İstasyonu");
+            comboBoxInis.Items.Add("Süreyya Plajı İstasyonu");
+            comboBoxInis.Items.Add("Maltepe İstasyonu");
+            comboBoxInis.Items.Add("Cevizli İstasyonu");
+            comboBoxInis.Items.Add("Atalar İstasyonu");
+            comboBoxInis.Items.Add("Başak İstasyonu");
+            comboBoxInis.Items.Add("Kartal İstasyonu");
+            comboBoxInis.Items.Add("Yunus İstasyonu");
+            comboBoxInis.Items.Add("Pendik İstasyonu");
+            comboBoxInis.Items.Add("Kaynarca İstasyonu");
+            comboBoxInis.Items.Add("Tersane İstasyonu");
+            comboBoxInis.Items.Add("Güzelyalı İstasyonu");
+            comboBoxInis.Items.Add("Aydıntepe İstasyonu");
+            comboBoxInis.Items.Add("İçmeler İstasyonu");
+            comboBoxInis.Items.Add("Tuzla İstasyonu");
+            comboBoxInis.Items.Add("Çayırova İstasyonu");
+            comboBoxInis.Items.Add("Fatih İstasyonu");
+            comboBoxInis.Items.Add("Osmangazi İstasyonu");
+            comboBoxInis.Items.Add("Darıca İstasyonu");
+            comboBoxInis.Items.Add("Gebze İstasyonu");
         }
 
-        private void button2_Click(object sender, EventArgs e)
+        private void buttonHesapla_Click(object sender, EventArgs e)
         {
-            if(comboBox1.SelectedIndex == -1 || comboBox2.SelectedIndex==-1)
+            if(comboBoxBinis.SelectedIndex == -1 || comboBoxInis.SelectedIndex==-1)
             {
                 MessageBox.Show("Lütfen istasyon seçimi yapınız.","İstasyon Seçimi !",MessageBoxButtons.OK,MessageBoxIcon.Error);
             }
             else
             {
-                if(comboBox2.SelectedIndex<=comboBox1.SelectedIndex)
+                if(comboBoxInis.SelectedIndex<=comboBoxBinis.SelectedIndex)
                 {
                     MessageBox.Show("İniş Durağı biniş durağından önce olamaz.", "Durak Seçimi !", MessageBoxButtons.OK, MessageBoxIcon.Error);
 
                 }
                 else
                 {
-                    if(textBox1.Text.Trim()=="")
+                    if(textBoxYolcuSayisi.Text.Trim()=="")
                     {
                         MessageBox.Show("Lütfen Yolcu sayısını giriniz.", "Veri hatası !", MessageBoxButtons.OK, MessageBoxIcon.Error);
 
                     }
                     else
                     {
-                        int yolcuSayisi = Convert.ToInt32(textBox1.Text.Trim());
+                        int yolcuSayisi = Convert.ToInt32(textBoxYolcuSayisi.Text.Trim());
                         
-                        if(textBox2.Text.Trim()=="")
+                        if(textBoxOgrenciSayisi.Text.Trim()=="")
                         {
-                            textBox2.Text = "0";
+                            textBoxOgrenciSayisi.Text = "0";
                         }
 
-                        int ogrenciSayisi = Convert.ToInt32(textBox2.Text.Trim());
+                        int ogrenciSayisi = Convert.ToInt32(textBoxOgrenciSayisi.Text.Trim());
 
-                        int binisDuragi = comboBox1.SelectedIndex;
-                        int inisDuragi = comboBox2.SelectedIndex;
+                        int binisDuragi = comboBoxBinis.SelectedIndex;
+                        int inisDuragi = comboBoxInis.SelectedIndex;
 
                         int durakSayisi = inisDuragi - binisDuragi;
 
@@ -282,15 +280,15 @@ namespace TrenUcreti
 
                         double toplamFiyat = tamYolcuSayisi * ucret + ogrenciSayisi * indirimliUcret;
 
-                        label6.Text = toplamFiyat.ToString() + " TL";
-                        label10.Text = durakSayisi.ToString();
+                        labelToplamUcret.Text = toplamFiyat.ToString() + " TL";
+                        labelDurakSayisi.Text = durakSayisi.ToString();
 
                     }
                 }
             }
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void buttonKapat_Click(object sender, EventArgs e)
         {
             Application.Exit();
         }

@@ -30,61 +30,61 @@
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.pictureBox2 = new System.Windows.Forms.PictureBox();
-            this.pictureBox3 = new System.Windows.Forms.PictureBox();
+            this.pictureBoxKart1 = new System.Windows.Forms.PictureBox();
+            this.pictureBoxKart2 = new System.Windows.Forms.PictureBox();
+            this.pictureBoxKart3 = new System.Windows.Forms.PictureBox();
             this.buttonYenile = new System.Windows.Forms.Button();
             this.buttonBaslat = new System.Windows.Forms.Button();
-            this.label1 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.listBox1 = new System.Windows.Forms.ListBox();
-            this.listBox2 = new System.Windows.Forms.ListBox();
-            this.timer1 = new System.Windows.Forms.Timer(this.components);
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
+            this.labelSureBaslik = new System.Windows.Forms.Label();
+            this.labelKalanSure = new System.Windows.Forms.Label();
+            this.labelPuanBaslik = new System.Windows.Forms.Label();
+            this.labelToplamPuan = new System.Windows.Forms.Label();
+            this.listBoxKartlar = new System.Windows.Forms.ListBox();
+            this.listBoxKarisikKartlar = new System.Windows.Forms.ListBox();
+            this.timerSure = new System.Windows.Forms.Timer(this.components);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxKart1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxKart2)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxKart3)).BeginInit();
             this.SuspendLayout();
             // 
-            // pictureBox1
+            // pictureBoxKart1
             // 
-            this.pictureBox1.Enabled = false;
-            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(58, 60);
-            this.pictureBox1.Margin = new System.Windows.Forms.Padding(5);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(248, 426);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox1.TabIndex = 0;
-            this.pictureBox1.TabStop = false;
-            this.pictureBox1.Click += new System.EventHandler(this.pictureBox1_Click);
+            this.pictureBoxKart1.Enabled = false;
+            this.pictureBoxKart1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBoxKart1.Image")));
+            this.pictureBoxKart1.Location = new System.Drawing.Point(58, 60);
+            this.pictureBoxKart1.Margin = new System.Windows.Forms.Padding(5);
+            this.pictureBoxKart1.Name = "pictureBoxKart1";
+            this.pictureBoxKart1.Size = new System.Drawing.Size(248, 426);
+            this.pictureBoxKart1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBoxKart1.TabIndex = 0;
+            this.pictureBoxKart1.TabStop = false;
+            this.pictureBoxKart1.Click += new System.EventHandler(this.pictureBoxKart1_Click);
             // 
-            // pictureBox2
+            // pictureBoxKart2
             // 
-            this.pictureBox2.Enabled = false;
-            this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
-            this.pictureBox2.Location = new System.Drawing.Point(338, 60);
-            this.pictureBox2.Margin = new System.Windows.Forms.Padding(5);
-            this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(248, 426);
-            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox2.TabIndex = 0;
-            this.pictureBox2.TabStop = false;
-            this.pictureBox2.Click += new System.EventHandler(this.pictureBox2_Click);
+            this.pictureBoxKart2.Enabled = false;
+            this.pictureBoxKart2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBoxKart2.Image")));
+            this.pictureBoxKart2.Location = new System.Drawing.Point(338, 60);
+            this.pictureBoxKart2.Margin = new System.Windows.Forms.Padding(5);
+            this.pictureBoxKart2.Name = "pictureBoxKart2";
+            this.pictureBoxKart2.Size = new System.Drawing.Size(248, 426);
+            this.pictureBoxKart2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBoxKart2.TabIndex = 0;
+            this.pictureBoxKart2.TabStop = false;
+            this.pictureBoxKart2.Click += new System.EventHandler(this.pictureBoxKart2_Click);
             // 
-            // pictureBox3
+            // pictureBoxKart3
             // 
-            this.pictureBox3.Enabled = false;
-            this.pictureBox3.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox3.Image")));
-            this.pictureBox3.Location = new System.Drawing.Point(618, 60);
-            this.pictureBox3.Margin = new System.Windows.Forms.Padding(5);
-            this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(248, 426);
-            this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox3.TabIndex = 0;
-            this.pictureBox3.TabStop = false;
-            this.pictureBox3.Click += new System.EventHandler(this.pictureBox3_Click);
+            this.pictureBoxKart3.Enabled = false;
+            this.pictureBoxKart3.Image = ((System.Drawing.Image)(resources.GetObject("pictureBoxKart3.Image")));
+            this.pictureBoxKart3.Location = new System.Drawing.Point(618, 60);
+            this.pictureBoxKart3.Margin = new System.Windows.Forms.Padding(5);
+            this.pictureBoxKart3.Name = "pictureBoxKart3";
+            this.pictureBoxKart3.Size = new System.Drawing.Size(248, 426);
+            this.pictureBoxKart3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBoxKart3.TabIndex = 0;
+            this.pictureBoxKart3.TabStop = false;
+            this.pictureBoxKart3.Click += new System.EventHandler(this.pictureBoxKart3_Click);
             // 
             // buttonYenile
             // 
@@ -109,89 +109,89 @@
             this.buttonBaslat.UseVisualStyleBackColor = true;
             this.buttonBaslat.Click += new System.EventHandler(this.buttonBaslat_Click);
             // 
-            // label1
+            // labelSureBaslik
             // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(924, 196);
-            this.label1.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(143, 29);
-            this.label1.TabIndex = 2;
-            this.label1.Text = "Kalan Süre :";
+            this.labelSureBaslik.AutoSize = true;
+            this.labelSureBaslik.Location = new System.Drawing.Point(924, 196);
+            this.labelSureBaslik.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
+            this.labelSureBaslik.Name = "labelSureBaslik";
+            this.labelSureBaslik.Size = new System.Drawing.Size(143, 29);
+            this.labelSureBaslik.TabIndex = 2;
+            this.labelSureBaslik.Text = "Kalan Süre :";
             // 
-            // label2
+            // labelKalanSure
             // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(1071, 196);
-            this.label2.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(70, 29);
-            this.label2.TabIndex = 2;
-            this.label2.Text = "20 sn";
+            this.labelKalanSure.AutoSize = true;
+            this.labelKalanSure.Location = new System.Drawing.Point(1071, 196);
+            this.labelKalanSure.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
+            this.labelKalanSure.Name = "labelKalanSure";
+            this.labelKalanSure.Size = new System.Drawing.Size(70, 29);
+            this.labelKalanSure.TabIndex = 2;
+            this.labelKalanSure.Text = "20 sn";
             // 
-            // label3
+            // labelPuanBaslik
             // 
-            this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(924, 299);
-            this.label3.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(169, 29);
-            this.label3.TabIndex = 2;
-            this.label3.Text = "Toplam Puan :";
+            this.labelPuanBaslik.AutoSize = true;
+            this.labelPuanBaslik.Location = new System.Drawing.Point(924, 299);
+            this.labelPuanBaslik.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
+            this.labelPuanBaslik.Name = "labelPuanBaslik";
+            this.labelPuanBaslik.Size = new System.Drawing.Size(169, 29);
+            this.labelPuanBaslik.TabIndex = 2;
+            this.labelPuanBaslik.Text = "Toplam Puan :";
             // 
-            // label4
+            // labelToplamPuan
             // 
-            this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(1099, 299);
-            this.label4.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(26, 29);
-            this.label4.TabIndex = 2;
-            this.label4.Text = "0";
+            this.labelToplamPuan.AutoSize = true;
+            this.labelToplamPuan.Location = new System.Drawing.Point(1099, 299);
+            this.labelToplamPuan.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
+            this.labelToplamPuan.Name = "labelToplamPuan";
+            this.labelToplamPuan.Size = new System.Drawing.Size(26, 29);
+            this.labelToplamPuan.TabIndex = 2;
+            this.labelToplamPuan.Text = "0";
             // 
-            // listBox1
+            // listBoxKartlar
             // 
-            this.listBox1.FormattingEnabled = true;
-            this.listBox1.ItemHeight = 29;
-            this.listBox1.Location = new System.Drawing.Point(915, 359);
-            this.listBox1.Margin = new System.Windows.Forms.Padding(5);
-            this.listBox1.Name = "listBox1";
-            this.listBox1.Size = new System.Drawing.Size(116, 236);
-            this.listBox1.TabIndex = 3;
-            this.listBox1.Visible = false;
+            this.listBoxKartlar.FormattingEnabled = true;
+            this.listBoxKartlar.ItemHeight = 29;
+            this.listBoxKartlar.Location = new System.Drawing.Point(915, 359);
+            this.listBoxKartlar.Margin = new System.Windows.Forms.Padding(5);
+            this.listBoxKartlar.Name = "listBoxKartlar";
+            this.listBoxKartlar.Size = new System.Drawing.Size(116, 236);
+            this.listBoxKartlar.TabIndex = 3;
+            this.listBoxKartlar.Visible = false;
             // 
-            // listBox2
+            // listBoxKarisikKartlar
             // 
-            this.listBox2.FormattingEnabled = true;
-            this.listBox2.ItemHeight = 29;
-            this.listBox2.Location = new System.Drawing.Point(1044, 359);
-            this.listBox2.Margin = new System.Windows.Forms.Padding(5);
-            this.listBox2.Name = "listBox2";
-            this.listBox2.Size = new System.Drawing.Size(116, 236);
-            this.listBox2.TabIndex = 3;
-            this.listBox2.Visible = false;
+            this.listBoxKarisikKartlar.FormattingEnabled = true;
+            this.listBoxKarisikKartlar.ItemHeight = 29;
+            this.listBoxKarisikKartlar.Location = new System.Drawing.Point(1044, 359);
+            this.listBoxKarisikKartlar.Margin = new System.Windows.Forms.Padding(5);
+            this.listBoxKarisikKartlar.Name = "listBoxKarisikKartlar";
+            this.listBoxKarisikKartlar.Size = new System.Drawing.Size(116, 236);
+            this.listBoxKarisikKartlar.TabIndex = 3;
+            this.listBoxKarisikKartlar.Visible = false;
             // 
-            // timer1
+            // timerSure
             // 
-            this.timer1.Interval = 1000;
-            this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
+            this.timerSure.Interval = 1000;
+            this.timerSure.Tick += new System.EventHandler(this.timerSure_Tick);
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(14F, 29F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1188, 627);
-            this.Controls.Add(this.listBox2);
-            this.Controls.Add(this.listBox1);
-            this.Controls.Add(this.label4);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.label3);
-            this.Controls.Add(this.label1);
+            this.Controls.Add(this.listBoxKarisikKartlar);
+            this.Controls.Add(this.listBoxKartlar);
+            this.Controls.Add(this.labelToplamPuan);
+            this.Controls.Add(this.labelKalanSure);
+            this.Controls.Add(this.labelPuanBaslik);
+            this.Controls.Add(this.labelSureBaslik);
             this.Controls.Add(this.buttonBaslat);
             this.Controls.Add(this.buttonYenile);
-            this.Controls.Add(this.pictureBox3);
-            this.Controls.Add(this.pictureBox2);
-            this.Controls.Add(this.pictureBox1);
+            this.Controls.Add(this.pictureBoxKart3);
+            this.Controls.Add(this.pictureBoxKart2);
+            this.Controls.Add(this.pictureBoxKart1);
             this.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Margin = new System.Windows.Forms.Padding(5);
@@ -199,9 +199,9 @@
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Oyun";
             this.TopMost = true;
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxKart1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxKart2)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxKart3)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -209,18 +209,18 @@
 
         #endregion
 
-        private System.Windows.Forms.PictureBox pictureBox1;
-        private System.Windows.Forms.PictureBox pictureBox2;
-        private System.Windows.Forms.PictureBox pictureBox3;
+        private System.Windows.Forms.PictureBox pictureBoxKart1;
+        private System.Windows.Forms.PictureBox pictureBoxKart2;
+        private System.Windows.Forms.PictureBox pictureBoxKart3;
         private System.Windows.Forms.Button buttonYenile;
         private System.Windows.Forms.Button buttonBaslat;
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.ListBox listBox1;
-        private System.Windows.Forms.ListBox listBox2;
-        private System.Windows.Forms.Timer timer1;
+        private System.Windows.Forms.Label labelSureBaslik;
+        private System.Windows.Forms.Label labelKalanSure;
+        private System.Windows.Forms.Label labelPuanBaslik;
+        private System.Windows.Forms.Label labelToplamPuan;
+        private System.Windows.Forms.ListBox listBoxKartlar;
+        private System.Windows.Forms.ListBox listBoxKarisikKartlar;
+        private System.Windows.Forms.Timer timerSure;
     }
 }
 

@@ -17,23 +17,22 @@ namespace listboxOrnek06102025
             InitializeComponent();
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void buttonTemizle_Click(object sender, EventArgs e)
         {
             listBoxMeyve.Items.Clear();
         }
 
-        private void button2_Click(object sender, EventArgs e)
+        private void buttonSil_Click(object sender, EventArgs e)
         {
-            // listBoxMeyve.Items.Remove("MUZ");
             listBoxMeyve.Items.RemoveAt(4);
         }
 
-        private void button3_Click(object sender, EventArgs e)
+        private void buttonEkle_Click(object sender, EventArgs e)
         {
             listBoxMeyve.Items.Add("ERİK");
         }
 
-        private void button4_Click(object sender, EventArgs e)
+        private void buttonKontrolEt_Click(object sender, EventArgs e)
         {
             if(listBoxMeyve.Items.Contains("ERİK"))
             {
@@ -45,24 +44,24 @@ namespace listboxOrnek06102025
             }
         }
 
-        private void button5_Click(object sender, EventArgs e)
+        private void buttonElemanSayisi_Click(object sender, EventArgs e)
         {
             int sayi=listBoxMeyve.Items.Count;
             MessageBox.Show("Eleman Sayısı = "+sayi);
         }
 
-        private void button6_Click(object sender, EventArgs e)
+        private void buttonSirasiniBul_Click(object sender, EventArgs e)
         {
             int arananElemanIndeksi=listBoxMeyve.Items.IndexOf("MUŞMULA");
             MessageBox.Show("Aranan Eleman "+(arananElemanIndeksi+1)+". sıradadır.");
         }
 
-        private void button7_Click(object sender, EventArgs e)
+        private void buttonArayaEkle_Click(object sender, EventArgs e)
         {
             listBoxMeyve.Items.Insert(3, "KİVİ");
         }
 
-        private void button8_Click(object sender, EventArgs e)
+        private void buttonSeciliElemaniGoster_Click(object sender, EventArgs e)
         {
             if(listBoxMeyve.SelectedItem==null)
             {
@@ -78,7 +77,7 @@ namespace listboxOrnek06102025
             
         }
 
-        private void button9_Click(object sender, EventArgs e)
+        private void buttonSeciliIndeksiGoster_Click(object sender, EventArgs e)
         {
             if(listBoxMeyve.SelectedIndex==-1)
             {

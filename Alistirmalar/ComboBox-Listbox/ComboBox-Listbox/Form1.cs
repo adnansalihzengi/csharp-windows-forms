@@ -17,49 +17,49 @@ namespace ComboBox_Listbox
             InitializeComponent();
         }
 
-        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
+        private void comboBoxSecim_SelectedIndexChanged(object sender, EventArgs e)
         {
-            listBox1.Items.Clear();
-            if (comboBox1.SelectedIndex==0)
+            listBoxListe.Items.Clear();
+            if (comboBoxSecim.SelectedIndex==0)
             {
-                listBox1.Items.Add("Ocak");
-                listBox1.Items.Add("Şubat");
-                listBox1.Items.Add("Mart");
-                listBox1.Items.Add("Nisan");
-                listBox1.Items.Add("Mayıs");
-                listBox1.Items.Add("Haziran");
-                listBox1.Items.Add("Temmuz");
-                listBox1.Items.Add("Ağustos");
-                listBox1.Items.Add("Eylül");
-                listBox1.Items.Add("Ekim");
-                listBox1.Items.Add("Kasım");
-                listBox1.Items.Add("Aralık");
+                listBoxListe.Items.Add("Ocak");
+                listBoxListe.Items.Add("Şubat");
+                listBoxListe.Items.Add("Mart");
+                listBoxListe.Items.Add("Nisan");
+                listBoxListe.Items.Add("Mayıs");
+                listBoxListe.Items.Add("Haziran");
+                listBoxListe.Items.Add("Temmuz");
+                listBoxListe.Items.Add("Ağustos");
+                listBoxListe.Items.Add("Eylül");
+                listBoxListe.Items.Add("Ekim");
+                listBoxListe.Items.Add("Kasım");
+                listBoxListe.Items.Add("Aralık");
 
             }
-            else if(comboBox1.SelectedIndex==1)
+            else if(comboBoxSecim.SelectedIndex==1)
             {
-                listBox1.Items.Add("Pazartesi");
-                listBox1.Items.Add("Salı");
-                listBox1.Items.Add("Çarşamba");
-                listBox1.Items.Add("Perşembe");
-                listBox1.Items.Add("Cuma");
-                listBox1.Items.Add("Cumartesi");
-                listBox1.Items.Add("Pazar");
+                listBoxListe.Items.Add("Pazartesi");
+                listBoxListe.Items.Add("Salı");
+                listBoxListe.Items.Add("Çarşamba");
+                listBoxListe.Items.Add("Perşembe");
+                listBoxListe.Items.Add("Cuma");
+                listBoxListe.Items.Add("Cumartesi");
+                listBoxListe.Items.Add("Pazar");
             }
-            else if(comboBox1.SelectedIndex==2)
+            else if(comboBoxSecim.SelectedIndex==2)
             {
-                listBox1.Items.Add("23 Eylül");
-                listBox1.Items.Add("21 Mart");
+                listBoxListe.Items.Add("23 Eylül");
+                listBoxListe.Items.Add("21 Mart");
 
             }
-            else if(comboBox1.SelectedIndex==3)
+            else if(comboBoxSecim.SelectedIndex==3)
             {
-                listBox1.Items.Add("21 Haziran");
+                listBoxListe.Items.Add("21 Haziran");
 
             }
             else
             {
-                listBox1.Items.Add("21 Aralık");
+                listBoxListe.Items.Add("21 Aralık");
             }
         }
     }

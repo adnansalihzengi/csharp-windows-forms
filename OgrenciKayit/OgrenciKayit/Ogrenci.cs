@@ -30,8 +30,6 @@ namespace OgrenciKayit
         public string Soyad { get => soyad; set => soyad = value; }
         public string Sinif { get => sinif; set => sinif = value; }
 
-       /* public Ogrenci()
-        { }*/
         public Ogrenci(int kayitNumarasi, int numara, string adi, string soyadi, string sinifi)
         {
             KayitNo = kayitNumarasi;
@@ -40,9 +38,5 @@ namespace OgrenciKayit
             Soyad = soyadi;
             Sinif = sinifi;
         }
-        /*public Ogrenci(string adi)
-        {
-            Ad = adi;
-        }*/
     }
 }

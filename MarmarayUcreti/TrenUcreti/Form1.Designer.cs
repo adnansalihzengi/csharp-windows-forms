@@ -28,266 +28,266 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.comboBox2 = new System.Windows.Forms.ComboBox();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
-            this.radioButton2 = new System.Windows.Forms.RadioButton();
-            this.radioButton1 = new System.Windows.Forms.RadioButton();
-            this.groupBox2 = new System.Windows.Forms.GroupBox();
-            this.label8 = new System.Windows.Forms.Label();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.label4 = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.label3 = new System.Windows.Forms.Label();
-            this.groupBox3 = new System.Windows.Forms.GroupBox();
-            this.label6 = new System.Windows.Forms.Label();
-            this.label10 = new System.Windows.Forms.Label();
-            this.label9 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.button1 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
-            this.groupBox1.SuspendLayout();
-            this.groupBox2.SuspendLayout();
-            this.groupBox3.SuspendLayout();
+            this.groupBoxYon = new System.Windows.Forms.GroupBox();
+            this.comboBoxInis = new System.Windows.Forms.ComboBox();
+            this.comboBoxBinis = new System.Windows.Forms.ComboBox();
+            this.labelInis = new System.Windows.Forms.Label();
+            this.labelBinis = new System.Windows.Forms.Label();
+            this.radioButtonHalkaliGebze = new System.Windows.Forms.RadioButton();
+            this.radioButtonGebzeHalkali = new System.Windows.Forms.RadioButton();
+            this.groupBoxYolcu = new System.Windows.Forms.GroupBox();
+            this.labelIndirimNotu = new System.Windows.Forms.Label();
+            this.textBoxOgrenciSayisi = new System.Windows.Forms.TextBox();
+            this.labelOgrenciSayisi = new System.Windows.Forms.Label();
+            this.textBoxYolcuSayisi = new System.Windows.Forms.TextBox();
+            this.labelYolcuSayisi = new System.Windows.Forms.Label();
+            this.groupBoxTutar = new System.Windows.Forms.GroupBox();
+            this.labelToplamUcret = new System.Windows.Forms.Label();
+            this.labelDurakSayisi = new System.Windows.Forms.Label();
+            this.labelDurakBaslik = new System.Windows.Forms.Label();
+            this.labelUcretBaslik = new System.Windows.Forms.Label();
+            this.buttonKapat = new System.Windows.Forms.Button();
+            this.buttonHesapla = new System.Windows.Forms.Button();
+            this.groupBoxYon.SuspendLayout();
+            this.groupBoxYolcu.SuspendLayout();
+            this.groupBoxTutar.SuspendLayout();
             this.SuspendLayout();
             // 
-            // groupBox1
+            // groupBoxYon
             // 
-            this.groupBox1.Controls.Add(this.comboBox2);
-            this.groupBox1.Controls.Add(this.comboBox1);
-            this.groupBox1.Controls.Add(this.label2);
-            this.groupBox1.Controls.Add(this.label1);
-            this.groupBox1.Controls.Add(this.radioButton2);
-            this.groupBox1.Controls.Add(this.radioButton1);
-            this.groupBox1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.groupBox1.Location = new System.Drawing.Point(11, 10);
-            this.groupBox1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.groupBox1.Size = new System.Drawing.Size(399, 130);
-            this.groupBox1.TabIndex = 0;
-            this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "Yön Seçme";
+            this.groupBoxYon.Controls.Add(this.comboBoxInis);
+            this.groupBoxYon.Controls.Add(this.comboBoxBinis);
+            this.groupBoxYon.Controls.Add(this.labelInis);
+            this.groupBoxYon.Controls.Add(this.labelBinis);
+            this.groupBoxYon.Controls.Add(this.radioButtonHalkaliGebze);
+            this.groupBoxYon.Controls.Add(this.radioButtonGebzeHalkali);
+            this.groupBoxYon.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.groupBoxYon.Location = new System.Drawing.Point(11, 10);
+            this.groupBoxYon.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.groupBoxYon.Name = "groupBoxYon";
+            this.groupBoxYon.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.groupBoxYon.Size = new System.Drawing.Size(399, 130);
+            this.groupBoxYon.TabIndex = 0;
+            this.groupBoxYon.TabStop = false;
+            this.groupBoxYon.Text = "Yön Seçme";
             // 
-            // comboBox2
+            // comboBoxInis
             // 
-            this.comboBox2.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.comboBox2.FormattingEnabled = true;
-            this.comboBox2.Location = new System.Drawing.Point(124, 92);
-            this.comboBox2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.comboBox2.Name = "comboBox2";
-            this.comboBox2.Size = new System.Drawing.Size(207, 24);
-            this.comboBox2.TabIndex = 4;
+            this.comboBoxInis.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.comboBoxInis.FormattingEnabled = true;
+            this.comboBoxInis.Location = new System.Drawing.Point(124, 92);
+            this.comboBoxInis.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.comboBoxInis.Name = "comboBoxInis";
+            this.comboBoxInis.Size = new System.Drawing.Size(207, 24);
+            this.comboBoxInis.TabIndex = 4;
             // 
-            // comboBox1
+            // comboBoxBinis
             // 
-            this.comboBox1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(124, 63);
-            this.comboBox1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(207, 24);
-            this.comboBox1.TabIndex = 2;
+            this.comboBoxBinis.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.comboBoxBinis.FormattingEnabled = true;
+            this.comboBoxBinis.Location = new System.Drawing.Point(124, 63);
+            this.comboBoxBinis.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.comboBoxBinis.Name = "comboBoxBinis";
+            this.comboBoxBinis.Size = new System.Drawing.Size(207, 24);
+            this.comboBoxBinis.TabIndex = 2;
             // 
-            // label2
+            // labelInis
             // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(24, 100);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(79, 16);
-            this.label2.TabIndex = 2;
-            this.label2.Text = "İniş Durağı : ";
+            this.labelInis.AutoSize = true;
+            this.labelInis.Location = new System.Drawing.Point(24, 100);
+            this.labelInis.Name = "labelInis";
+            this.labelInis.Size = new System.Drawing.Size(79, 16);
+            this.labelInis.TabIndex = 2;
+            this.labelInis.Text = "İniş Durağı : ";
             // 
-            // label1
+            // labelBinis
             // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(24, 66);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(88, 16);
-            this.label1.TabIndex = 2;
-            this.label1.Text = "Biniş Durağı : ";
+            this.labelBinis.AutoSize = true;
+            this.labelBinis.Location = new System.Drawing.Point(24, 66);
+            this.labelBinis.Name = "labelBinis";
+            this.labelBinis.Size = new System.Drawing.Size(88, 16);
+            this.labelBinis.TabIndex = 2;
+            this.labelBinis.Text = "Biniş Durağı : ";
             // 
-            // radioButton2
+            // radioButtonHalkaliGebze
             // 
-            this.radioButton2.AutoSize = true;
-            this.radioButton2.Location = new System.Drawing.Point(226, 26);
-            this.radioButton2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.radioButton2.Name = "radioButton2";
-            this.radioButton2.Size = new System.Drawing.Size(135, 20);
-            this.radioButton2.TabIndex = 1;
-            this.radioButton2.TabStop = true;
-            this.radioButton2.Text = "Halkalı ---> Gebze";
-            this.radioButton2.UseVisualStyleBackColor = true;
-            this.radioButton2.CheckedChanged += new System.EventHandler(this.radioButton2_CheckedChanged);
+            this.radioButtonHalkaliGebze.AutoSize = true;
+            this.radioButtonHalkaliGebze.Location = new System.Drawing.Point(226, 26);
+            this.radioButtonHalkaliGebze.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.radioButtonHalkaliGebze.Name = "radioButtonHalkaliGebze";
+            this.radioButtonHalkaliGebze.Size = new System.Drawing.Size(135, 20);
+            this.radioButtonHalkaliGebze.TabIndex = 1;
+            this.radioButtonHalkaliGebze.TabStop = true;
+            this.radioButtonHalkaliGebze.Text = "Halkalı ---> Gebze";
+            this.radioButtonHalkaliGebze.UseVisualStyleBackColor = true;
+            this.radioButtonHalkaliGebze.CheckedChanged += new System.EventHandler(this.radioButtonHalkaliGebze_CheckedChanged);
             // 
-            // radioButton1
+            // radioButtonGebzeHalkali
             // 
-            this.radioButton1.AutoSize = true;
-            this.radioButton1.Location = new System.Drawing.Point(28, 26);
-            this.radioButton1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.radioButton1.Name = "radioButton1";
-            this.radioButton1.Size = new System.Drawing.Size(135, 20);
-            this.radioButton1.TabIndex = 0;
-            this.radioButton1.TabStop = true;
-            this.radioButton1.Text = "Gebze ---> Halkalı";
-            this.radioButton1.UseVisualStyleBackColor = true;
-            this.radioButton1.CheckedChanged += new System.EventHandler(this.radioButton1_CheckedChanged);
+            this.radioButtonGebzeHalkali.AutoSize = true;
+            this.radioButtonGebzeHalkali.Location = new System.Drawing.Point(28, 26);
+            this.radioButtonGebzeHalkali.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.radioButtonGebzeHalkali.Name = "radioButtonGebzeHalkali";
+            this.radioButtonGebzeHalkali.Size = new System.Drawing.Size(135, 20);
+            this.radioButtonGebzeHalkali.TabIndex = 0;
+            this.radioButtonGebzeHalkali.TabStop = true;
+            this.radioButtonGebzeHalkali.Text = "Gebze ---> Halkalı";
+            this.radioButtonGebzeHalkali.UseVisualStyleBackColor = true;
+            this.radioButtonGebzeHalkali.CheckedChanged += new System.EventHandler(this.radioButtonGebzeHalkali_CheckedChanged);
             // 
-            // groupBox2
+            // groupBoxYolcu
             // 
-            this.groupBox2.Controls.Add(this.label8);
-            this.groupBox2.Controls.Add(this.textBox2);
-            this.groupBox2.Controls.Add(this.label4);
-            this.groupBox2.Controls.Add(this.textBox1);
-            this.groupBox2.Controls.Add(this.label3);
-            this.groupBox2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.groupBox2.Location = new System.Drawing.Point(11, 145);
-            this.groupBox2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.groupBox2.Size = new System.Drawing.Size(399, 90);
-            this.groupBox2.TabIndex = 0;
-            this.groupBox2.TabStop = false;
-            this.groupBox2.Text = "Yolcu ";
+            this.groupBoxYolcu.Controls.Add(this.labelIndirimNotu);
+            this.groupBoxYolcu.Controls.Add(this.textBoxOgrenciSayisi);
+            this.groupBoxYolcu.Controls.Add(this.labelOgrenciSayisi);
+            this.groupBoxYolcu.Controls.Add(this.textBoxYolcuSayisi);
+            this.groupBoxYolcu.Controls.Add(this.labelYolcuSayisi);
+            this.groupBoxYolcu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.groupBoxYolcu.Location = new System.Drawing.Point(11, 145);
+            this.groupBoxYolcu.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.groupBoxYolcu.Name = "groupBoxYolcu";
+            this.groupBoxYolcu.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.groupBoxYolcu.Size = new System.Drawing.Size(399, 90);
+            this.groupBoxYolcu.TabIndex = 0;
+            this.groupBoxYolcu.TabStop = false;
+            this.groupBoxYolcu.Text = "Yolcu ";
             // 
-            // label8
+            // labelIndirimNotu
             // 
-            this.label8.AutoSize = true;
-            this.label8.Location = new System.Drawing.Point(216, 56);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(131, 16);
-            this.label8.TabIndex = 8;
-            this.label8.Text = "Öğrenci %52 İndirimli";
+            this.labelIndirimNotu.AutoSize = true;
+            this.labelIndirimNotu.Location = new System.Drawing.Point(216, 56);
+            this.labelIndirimNotu.Name = "labelIndirimNotu";
+            this.labelIndirimNotu.Size = new System.Drawing.Size(131, 16);
+            this.labelIndirimNotu.TabIndex = 8;
+            this.labelIndirimNotu.Text = "Öğrenci %52 İndirimli";
             // 
-            // textBox2
+            // textBoxOgrenciSayisi
             // 
-            this.textBox2.Location = new System.Drawing.Point(121, 50);
-            this.textBox2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(89, 22);
-            this.textBox2.TabIndex = 7;
-            this.textBox2.Text = "0";
+            this.textBoxOgrenciSayisi.Location = new System.Drawing.Point(121, 50);
+            this.textBoxOgrenciSayisi.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textBoxOgrenciSayisi.Name = "textBoxOgrenciSayisi";
+            this.textBoxOgrenciSayisi.Size = new System.Drawing.Size(89, 22);
+            this.textBoxOgrenciSayisi.TabIndex = 7;
+            this.textBoxOgrenciSayisi.Text = "0";
             // 
-            // label4
+            // labelOgrenciSayisi
             // 
-            this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(13, 53);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(106, 16);
-            this.label4.TabIndex = 2;
-            this.label4.Text = "Öğrenci Sayısı  : ";
+            this.labelOgrenciSayisi.AutoSize = true;
+            this.labelOgrenciSayisi.Location = new System.Drawing.Point(13, 53);
+            this.labelOgrenciSayisi.Name = "labelOgrenciSayisi";
+            this.labelOgrenciSayisi.Size = new System.Drawing.Size(106, 16);
+            this.labelOgrenciSayisi.TabIndex = 2;
+            this.labelOgrenciSayisi.Text = "Öğrenci Sayısı  : ";
             // 
-            // textBox1
+            // textBoxYolcuSayisi
             // 
-            this.textBox1.Location = new System.Drawing.Point(121, 25);
-            this.textBox1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(89, 22);
-            this.textBox1.TabIndex = 5;
-            this.textBox1.Text = "0";
+            this.textBoxYolcuSayisi.Location = new System.Drawing.Point(121, 25);
+            this.textBoxYolcuSayisi.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textBoxYolcuSayisi.Name = "textBoxYolcuSayisi";
+            this.textBoxYolcuSayisi.Size = new System.Drawing.Size(89, 22);
+            this.textBoxYolcuSayisi.TabIndex = 5;
+            this.textBoxYolcuSayisi.Text = "0";
             // 
-            // label3
+            // labelYolcuSayisi
             // 
-            this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(13, 27);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(93, 16);
-            this.label3.TabIndex = 2;
-            this.label3.Text = "Yolcu Sayısı  : ";
+            this.labelYolcuSayisi.AutoSize = true;
+            this.labelYolcuSayisi.Location = new System.Drawing.Point(13, 27);
+            this.labelYolcuSayisi.Name = "labelYolcuSayisi";
+            this.labelYolcuSayisi.Size = new System.Drawing.Size(93, 16);
+            this.labelYolcuSayisi.TabIndex = 2;
+            this.labelYolcuSayisi.Text = "Yolcu Sayısı  : ";
             // 
-            // groupBox3
+            // groupBoxTutar
             // 
-            this.groupBox3.Controls.Add(this.label6);
-            this.groupBox3.Controls.Add(this.label10);
-            this.groupBox3.Controls.Add(this.label9);
-            this.groupBox3.Controls.Add(this.label5);
-            this.groupBox3.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.groupBox3.Location = new System.Drawing.Point(11, 240);
-            this.groupBox3.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.groupBox3.Size = new System.Drawing.Size(399, 109);
-            this.groupBox3.TabIndex = 0;
-            this.groupBox3.TabStop = false;
-            this.groupBox3.Text = "Ödenecek Tutar";
+            this.groupBoxTutar.Controls.Add(this.labelToplamUcret);
+            this.groupBoxTutar.Controls.Add(this.labelDurakSayisi);
+            this.groupBoxTutar.Controls.Add(this.labelDurakBaslik);
+            this.groupBoxTutar.Controls.Add(this.labelUcretBaslik);
+            this.groupBoxTutar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.groupBoxTutar.Location = new System.Drawing.Point(11, 240);
+            this.groupBoxTutar.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.groupBoxTutar.Name = "groupBoxTutar";
+            this.groupBoxTutar.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.groupBoxTutar.Size = new System.Drawing.Size(399, 109);
+            this.groupBoxTutar.TabIndex = 0;
+            this.groupBoxTutar.TabStop = false;
+            this.groupBoxTutar.Text = "Ödenecek Tutar";
             // 
-            // label6
+            // labelToplamUcret
             // 
-            this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label6.ForeColor = System.Drawing.Color.DarkRed;
-            this.label6.Location = new System.Drawing.Point(198, 32);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(30, 25);
-            this.label6.TabIndex = 2;
-            this.label6.Text = "0 ";
+            this.labelToplamUcret.AutoSize = true;
+            this.labelToplamUcret.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.labelToplamUcret.ForeColor = System.Drawing.Color.DarkRed;
+            this.labelToplamUcret.Location = new System.Drawing.Point(198, 32);
+            this.labelToplamUcret.Name = "labelToplamUcret";
+            this.labelToplamUcret.Size = new System.Drawing.Size(30, 25);
+            this.labelToplamUcret.TabIndex = 2;
+            this.labelToplamUcret.Text = "0 ";
             // 
-            // label10
+            // labelDurakSayisi
             // 
-            this.label10.AutoSize = true;
-            this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label10.Location = new System.Drawing.Point(198, 70);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(36, 25);
-            this.label10.TabIndex = 2;
-            this.label10.Text = "12";
+            this.labelDurakSayisi.AutoSize = true;
+            this.labelDurakSayisi.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.labelDurakSayisi.Location = new System.Drawing.Point(198, 70);
+            this.labelDurakSayisi.Name = "labelDurakSayisi";
+            this.labelDurakSayisi.Size = new System.Drawing.Size(36, 25);
+            this.labelDurakSayisi.TabIndex = 2;
+            this.labelDurakSayisi.Text = "12";
             // 
-            // label9
+            // labelDurakBaslik
             // 
-            this.label9.AutoSize = true;
-            this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label9.Location = new System.Drawing.Point(29, 70);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(147, 25);
-            this.label9.TabIndex = 2;
-            this.label9.Text = "Durak Sayısı :";
+            this.labelDurakBaslik.AutoSize = true;
+            this.labelDurakBaslik.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.labelDurakBaslik.Location = new System.Drawing.Point(29, 70);
+            this.labelDurakBaslik.Name = "labelDurakBaslik";
+            this.labelDurakBaslik.Size = new System.Drawing.Size(147, 25);
+            this.labelDurakBaslik.TabIndex = 2;
+            this.labelDurakBaslik.Text = "Durak Sayısı :";
             // 
-            // label5
+            // labelUcretBaslik
             // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label5.Location = new System.Drawing.Point(16, 32);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(166, 25);
-            this.label5.TabIndex = 2;
-            this.label5.Text = "Toplam Ücret  : ";
+            this.labelUcretBaslik.AutoSize = true;
+            this.labelUcretBaslik.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.labelUcretBaslik.Location = new System.Drawing.Point(16, 32);
+            this.labelUcretBaslik.Name = "labelUcretBaslik";
+            this.labelUcretBaslik.Size = new System.Drawing.Size(166, 25);
+            this.labelUcretBaslik.TabIndex = 2;
+            this.labelUcretBaslik.Text = "Toplam Ücret  : ";
             // 
-            // button1
+            // buttonKapat
             // 
-            this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button1.Location = new System.Drawing.Point(305, 353);
-            this.button1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(103, 31);
-            this.button1.TabIndex = 9;
-            this.button1.Text = "Kapat";
-            this.button1.UseVisualStyleBackColor = true;
-            this.button1.Click += new System.EventHandler(this.button1_Click);
+            this.buttonKapat.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.buttonKapat.Location = new System.Drawing.Point(305, 353);
+            this.buttonKapat.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.buttonKapat.Name = "buttonKapat";
+            this.buttonKapat.Size = new System.Drawing.Size(103, 31);
+            this.buttonKapat.TabIndex = 9;
+            this.buttonKapat.Text = "Kapat";
+            this.buttonKapat.UseVisualStyleBackColor = true;
+            this.buttonKapat.Click += new System.EventHandler(this.buttonKapat_Click);
             // 
-            // button2
+            // buttonHesapla
             // 
-            this.button2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button2.Location = new System.Drawing.Point(169, 353);
-            this.button2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(109, 31);
-            this.button2.TabIndex = 8;
-            this.button2.Text = "Hesapla";
-            this.button2.UseVisualStyleBackColor = true;
-            this.button2.Click += new System.EventHandler(this.button2_Click);
+            this.buttonHesapla.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.buttonHesapla.Location = new System.Drawing.Point(169, 353);
+            this.buttonHesapla.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.buttonHesapla.Name = "buttonHesapla";
+            this.buttonHesapla.Size = new System.Drawing.Size(109, 31);
+            this.buttonHesapla.TabIndex = 8;
+            this.buttonHesapla.Text = "Hesapla";
+            this.buttonHesapla.UseVisualStyleBackColor = true;
+            this.buttonHesapla.Click += new System.EventHandler(this.buttonHesapla_Click);
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(420, 395);
-            this.Controls.Add(this.button2);
-            this.Controls.Add(this.button1);
-            this.Controls.Add(this.groupBox3);
-            this.Controls.Add(this.groupBox2);
-            this.Controls.Add(this.groupBox1);
+            this.Controls.Add(this.buttonHesapla);
+            this.Controls.Add(this.buttonKapat);
+            this.Controls.Add(this.groupBoxTutar);
+            this.Controls.Add(this.groupBoxYolcu);
+            this.Controls.Add(this.groupBoxYon);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.MaximizeBox = false;
@@ -295,38 +295,38 @@
             this.Name = "Form1";
             this.Text = "Marmaray Bilet Ücreti ";
             this.Load += new System.EventHandler(this.Form1_Load);
-            this.groupBox1.ResumeLayout(false);
-            this.groupBox1.PerformLayout();
-            this.groupBox2.ResumeLayout(false);
-            this.groupBox2.PerformLayout();
-            this.groupBox3.ResumeLayout(false);
-            this.groupBox3.PerformLayout();
+            this.groupBoxYon.ResumeLayout(false);
+            this.groupBoxYon.PerformLayout();
+            this.groupBoxYolcu.ResumeLayout(false);
+            this.groupBoxYolcu.PerformLayout();
+            this.groupBoxTutar.ResumeLayout(false);
+            this.groupBoxTutar.PerformLayout();
             this.ResumeLayout(false);
 
         }
 
         #endregion
 
-        private System.Windows.Forms.GroupBox groupBox1;
-        private System.Windows.Forms.ComboBox comboBox2;
-        private System.Windows.Forms.ComboBox comboBox1;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.RadioButton radioButton2;
-        private System.Windows.Forms.RadioButton radioButton1;
-        private System.Windows.Forms.GroupBox groupBox2;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.GroupBox groupBox3;
-        private System.Windows.Forms.Label label6;
-        private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.Label label8;
-        private System.Windows.Forms.Label label10;
-        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.GroupBox groupBoxYon;
+        private System.Windows.Forms.ComboBox comboBoxInis;
+        private System.Windows.Forms.ComboBox comboBoxBinis;
+        private System.Windows.Forms.Label labelInis;
+        private System.Windows.Forms.Label labelBinis;
+        private System.Windows.Forms.RadioButton radioButtonHalkaliGebze;
+        private System.Windows.Forms.RadioButton radioButtonGebzeHalkali;
+        private System.Windows.Forms.GroupBox groupBoxYolcu;
+        private System.Windows.Forms.TextBox textBoxOgrenciSayisi;
+        private System.Windows.Forms.Label labelOgrenciSayisi;
+        private System.Windows.Forms.TextBox textBoxYolcuSayisi;
+        private System.Windows.Forms.Label labelYolcuSayisi;
+        private System.Windows.Forms.GroupBox groupBoxTutar;
+        private System.Windows.Forms.Label labelToplamUcret;
+        private System.Windows.Forms.Label labelUcretBaslik;
+        private System.Windows.Forms.Button buttonKapat;
+        private System.Windows.Forms.Button buttonHesapla;
+        private System.Windows.Forms.Label labelIndirimNotu;
+        private System.Windows.Forms.Label labelDurakSayisi;
+        private System.Windows.Forms.Label labelDurakBaslik;
     }
 }
 

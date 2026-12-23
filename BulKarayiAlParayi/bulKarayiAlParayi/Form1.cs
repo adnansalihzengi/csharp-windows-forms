@@ -21,50 +21,50 @@ namespace bulKarayiAlParayi
         {
             sayac = 20;
             toplamPuan = 0;
-            label4.Text = toplamPuan.ToString();
-            timer1.Start();
-            label2.Text = "20 sn";
+            labelToplamPuan.Text = toplamPuan.ToString();
+            timerSure.Start();
+            labelKalanSure.Text = "20 sn";
             buttonBaslat.Enabled = false;
             
-            pictureBox1.Enabled = true;
-            pictureBox2.Enabled = true;
-            pictureBox3.Enabled = true;
+            pictureBoxKart1.Enabled = true;
+            pictureBoxKart2.Enabled = true;
+            pictureBoxKart3.Enabled = true;
 
-            listBox2.Items.Clear();
+            listBoxKarisikKartlar.Items.Clear();
 
-            listBox1.Items.Add("A.png");
-            listBox1.Items.Add("A.png");
-            listBox1.Items.Add("B.png");
+            listBoxKartlar.Items.Add("A.png");
+            listBoxKartlar.Items.Add("A.png");
+            listBoxKartlar.Items.Add("B.png");
 
-            pictureBox1.ImageLocation = "resimler/question.png";
-            pictureBox2.ImageLocation = "resimler/question.png";
-            pictureBox3.ImageLocation = "resimler/question.png";
+            pictureBoxKart1.ImageLocation = "resimler/question.png";
+            pictureBoxKart2.ImageLocation = "resimler/question.png";
+            pictureBoxKart3.ImageLocation = "resimler/question.png";
 
-            //rastgele listbox1'den eleman seçip listbox2'ye atıyor.
-            // listbox1'den de seçtiği elemanı siliyor.
+            //rastgele listBoxKartlar'den eleman seçip listBoxKarisikKartlar'ye atıyor.
+            // listBoxKartlar'den de seçtiği elemanı siliyor.
 
             for(int i=1;i<=3;i++)
             {
-                int sayi = rastgele.Next(0, listBox1.Items.Count);
-                listBox2.Items.Add(listBox1.Items[sayi].ToString());
-                listBox1.Items.RemoveAt(sayi);
+                int sayi = rastgele.Next(0, listBoxKartlar.Items.Count);
+                listBoxKarisikKartlar.Items.Add(listBoxKartlar.Items[sayi].ToString());
+                listBoxKartlar.Items.RemoveAt(sayi);
             }
 
         }
 
         int sayac = 20;
-        private void timer1_Tick(object sender, EventArgs e)
+        private void timerSure_Tick(object sender, EventArgs e)
         {
             sayac--;
-            label2.Text = "";
-            label2.Text = sayac + " sn";
+            labelKalanSure.Text = "";
+            labelKalanSure.Text = sayac + " sn";
 
             if(sayac==0)
             {
-                timer1.Stop();
-                pictureBox1.Enabled = false;
-                pictureBox2.Enabled = false;
-                pictureBox3.Enabled = false;
+                timerSure.Stop();
+                pictureBoxKart1.Enabled = false;
+                pictureBoxKart2.Enabled = false;
+                pictureBoxKart3.Enabled = false;
                 buttonYenile.Enabled = false;
                 buttonBaslat.Enabled = true;
 
@@ -84,86 +84,86 @@ namespace bulKarayiAlParayi
         // Kart açıldıktan sonra tekrar tıklanıp puan alınmasın diye kartları kilitler.
         private void KartlariAc(bool acik)
         {
-            pictureBox1.Enabled = acik;
-            pictureBox2.Enabled = acik;
-            pictureBox3.Enabled = acik;
+            pictureBoxKart1.Enabled = acik;
+            pictureBoxKart2.Enabled = acik;
+            pictureBoxKart3.Enabled = acik;
         }
 
-        private void pictureBox1_Click(object sender, EventArgs e)
+        private void pictureBoxKart1_Click(object sender, EventArgs e)
         {
             KartlariAc(false);
 
-            pictureBox1.ImageLocation = $"resimler/{listBox2.Items[0]}";
-            pictureBox2.ImageLocation = $"resimler/{listBox2.Items[1]}";
-            pictureBox3.ImageLocation = $"resimler/{listBox2.Items[2]}";
+            pictureBoxKart1.ImageLocation = $"resimler/{listBoxKarisikKartlar.Items[0]}";
+            pictureBoxKart2.ImageLocation = $"resimler/{listBoxKarisikKartlar.Items[1]}";
+            pictureBoxKart3.ImageLocation = $"resimler/{listBoxKarisikKartlar.Items[2]}";
 
             buttonYenile.Enabled = true;
 
-            if (listBox2.Items[0].ToString()=="B.png")
+            if (listBoxKarisikKartlar.Items[0].ToString()=="B.png")
             {
                 toplamPuan++;
-                label4.Text = toplamPuan.ToString();
+                labelToplamPuan.Text = toplamPuan.ToString();
             }
 
 
         }
 
-        private void pictureBox2_Click(object sender, EventArgs e)
+        private void pictureBoxKart2_Click(object sender, EventArgs e)
         {
             KartlariAc(false);
 
-            pictureBox1.ImageLocation = $"resimler/{listBox2.Items[0]}";
-            pictureBox2.ImageLocation = $"resimler/{listBox2.Items[1]}";
-            pictureBox3.ImageLocation = $"resimler/{listBox2.Items[2]}";
+            pictureBoxKart1.ImageLocation = $"resimler/{listBoxKarisikKartlar.Items[0]}";
+            pictureBoxKart2.ImageLocation = $"resimler/{listBoxKarisikKartlar.Items[1]}";
+            pictureBoxKart3.ImageLocation = $"resimler/{listBoxKarisikKartlar.Items[2]}";
 
             buttonYenile.Enabled = true;
 
-            if (listBox2.Items[1].ToString() == "B.png")
+            if (listBoxKarisikKartlar.Items[1].ToString() == "B.png")
             {
                 toplamPuan++;
-                label4.Text = toplamPuan.ToString();
+                labelToplamPuan.Text = toplamPuan.ToString();
             }
         }
 
-        private void pictureBox3_Click(object sender, EventArgs e)
+        private void pictureBoxKart3_Click(object sender, EventArgs e)
         {
             KartlariAc(false);
 
-            pictureBox1.ImageLocation = $"resimler/{listBox2.Items[0]}";
-            pictureBox2.ImageLocation = $"resimler/{listBox2.Items[1]}";
-            pictureBox3.ImageLocation = $"resimler/{listBox2.Items[2]}";
+            pictureBoxKart1.ImageLocation = $"resimler/{listBoxKarisikKartlar.Items[0]}";
+            pictureBoxKart2.ImageLocation = $"resimler/{listBoxKarisikKartlar.Items[1]}";
+            pictureBoxKart3.ImageLocation = $"resimler/{listBoxKarisikKartlar.Items[2]}";
 
             buttonYenile.Enabled = true;
 
 
-            if (listBox2.Items[2].ToString() == "B.png")
+            if (listBoxKarisikKartlar.Items[2].ToString() == "B.png")
             {
                 toplamPuan++;
-                label4.Text = toplamPuan.ToString();
+                labelToplamPuan.Text = toplamPuan.ToString();
             }
         }
 
         private void buttonYenile_Click(object sender, EventArgs e)
         {
             KartlariAc(true);
-            listBox2.Items.Clear();
+            listBoxKarisikKartlar.Items.Clear();
 
-            listBox1.Items.Add("A.png");
-            listBox1.Items.Add("A.png");
-            listBox1.Items.Add("B.png");
+            listBoxKartlar.Items.Add("A.png");
+            listBoxKartlar.Items.Add("A.png");
+            listBoxKartlar.Items.Add("B.png");
 
-            pictureBox1.ImageLocation = "resimler/question.png";
-            pictureBox2.ImageLocation = "resimler/question.png";
-            pictureBox3.ImageLocation = "resimler/question.png";
+            pictureBoxKart1.ImageLocation = "resimler/question.png";
+            pictureBoxKart2.ImageLocation = "resimler/question.png";
+            pictureBoxKart3.ImageLocation = "resimler/question.png";
 
-            //rastgele listbox1'den eleman seçip listbox2'ye atıyor.
-            // listbox1'den de seçtiği elemanı siliyor.
+            //rastgele listBoxKartlar'den eleman seçip listBoxKarisikKartlar'ye atıyor.
+            // listBoxKartlar'den de seçtiği elemanı siliyor.
 
             for (int i = 1; i <= 3; i++)
             {
-                int sayi = rastgele.Next(0, listBox1.Items.Count);
-                listBox2.Items.Add(listBox1.Items[sayi].ToString());
-                listBox1.Items.RemoveAt(sayi);
+                int sayi = rastgele.Next(0, listBoxKartlar.Items.Count);
+                listBoxKarisikKartlar.Items.Add(listBoxKartlar.Items[sayi].ToString());
+                listBoxKartlar.Items.RemoveAt(sayi);
             }
         }
     }

@@ -27,14 +27,14 @@ namespace listboxOrnek2
             {
                 string isim = textBoxIsim.Text.Trim().ToUpper();
 
-                if (listBoxIsımler.Items.Contains(isim))
+                if (listBoxIsimler.Items.Contains(isim))
                 {
                     
                     MessageBox.Show("Aynı isim listede mevcuttur.","Uyarı !",MessageBoxButtons.YesNo,MessageBoxIcon.Warning);
                 }
                 else
                 {
-                    listBoxIsımler.Items.Add(isim);
+                    listBoxIsimler.Items.Add(isim);
                     textBoxIsim.Clear();
                     textBoxIsim.Focus();
                 }
@@ -50,9 +50,9 @@ namespace listboxOrnek2
             int sayi = rastgele.Next(0, 101);
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void buttonGoster_Click(object sender, EventArgs e)
         {
-            MessageBox.Show(listBoxIsımler.Items[2].ToString());
+            MessageBox.Show(listBoxIsimler.Items[2].ToString());
         }
     }
 }
