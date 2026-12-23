@@ -233,14 +233,30 @@ namespace TrenUcreti
                     }
                     else
                     {
-                        int yolcuSayisi = Convert.ToInt32(textBoxYolcuSayisi.Text.Trim());
+                        int yolcuSayisi;
+                        if (!int.TryParse(textBoxYolcuSayisi.Text.Trim(), out yolcuSayisi) || yolcuSayisi <= 0)
+                        {
+                            MessageBox.Show("Yolcu sayısı 1 veya daha büyük bir sayı olmalıdır.", "Veri hatası !", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            return;
+                        }
                         
                         if(textBoxOgrenciSayisi.Text.Trim()=="")
                         {
                             textBoxOgrenciSayisi.Text = "0";
                         }
 
-                        int ogrenciSayisi = Convert.ToInt32(textBoxOgrenciSayisi.Text.Trim());
+                        int ogrenciSayisi;
+                        if (!int.TryParse(textBoxOgrenciSayisi.Text.Trim(), out ogrenciSayisi) || ogrenciSayisi < 0)
+                        {
+                            MessageBox.Show("Öğrenci sayısı 0 veya daha büyük bir sayı olmalıdır.", "Veri hatası !", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            return;
+                        }
+
+                        if (ogrenciSayisi > yolcuSayisi)
+                        {
+                            MessageBox.Show("Öğrenci sayısı yolcu sayısından fazla olamaz.", "Veri hatası !", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            return;
+                        }
 
                         int binisDuragi = comboBoxBinis.SelectedIndex;
                         int inisDuragi = comboBoxInis.SelectedIndex;
@@ -280,7 +296,7 @@ namespace TrenUcreti
 
                         double toplamFiyat = tamYolcuSayisi * ucret + ogrenciSayisi * indirimliUcret;
 
-                        labelToplamUcret.Text = toplamFiyat.ToString() + " TL";
+                        labelToplamUcret.Text = toplamFiyat.ToString("0.00") + " TL";
                         labelDurakSayisi.Text = durakSayisi.ToString();
 
                     }
